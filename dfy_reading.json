@@ -835,7 +835,7 @@
       "site": "东京理科大学",
       "url": "https://sciencesources.eurekalert.org/news-releases/1151272",
       "tag": "纳米材料",
-      "image": "dfy_r_nanohoop",
+      "image": "https://raw.githubusercontent.com/FishDoge9/dfy-reading/main/dfy_r_nanohoop.png",
       "title": "Gold and copper cut a 10-step synthesis down to 8",
       "titleCn": "金与铜把十步合成缩短到八步",
       "passage": "Some of chemistry's most attractive structures are also the hardest to build. Take interlocked carbon nanohoops: rings of carbon atoms that pass through one another like the links of a chain, yet cannot be pulled apart. Each ring is only nanometres (billionths of a metre) wide. Chemists want them because the linked shape should bring unusual mechanical and electronic behaviour, and because linked rings are natural parts of future molecular machines.\n\nMaking them, however, has been slow and expensive. The rings must be closed around each other in the right order, and each step gives little product. A typical route needed over ten steps, and every extra step lowers the yield, so few labs tried.\n\nA team at Tokyo University of Science has now brought the route down to eight steps, EurekAlert reports. Their trick is to combine two kinds of reversible (able to form and break again) bonds, one with gold and one with copper. Because these bonds can rearrange themselves, the rings are guided into position instead of being forced, and much of the work can be done in one container.\n\nShorter routes mean more groups can make these rings and test what they can do. The method, published in Angewandte Chemie, may open the way to complex nanomaterials and to supramolecular nanomachines built from many molecules.",
