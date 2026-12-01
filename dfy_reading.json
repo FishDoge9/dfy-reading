@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12",
   "reading": [
     {
@@ -591,6 +591,301 @@
       ],
       "url": "https://www.science.org/news",
       "site": "Science / AAAS 新闻"
+    },
+    {
+      "id": "r11",
+      "date": "2026-11",
+      "source": "Advanced Energy Materials",
+      "site": "DGIST–KIST 联合研究团队",
+      "url": "https://onlinelibrary.wiley.com/journal/16146840",
+      "tag": "新能源",
+      "image": "dfy_r_solar",
+      "title": "Vitamin-like additive makes solar cells last longer",
+      "titleCn": "类维生素添加剂让太阳能电池更长寿",
+      "passage": "Solar cells made of a material called perovskite (a cheap crystal that turns light into electricity) have a serious weakness. They work well at first, but they break down quickly in strong sunlight. Now a team in South Korea has found a simple way to slow that decay: feeding the crystal a common natural substance.\n\nThe researchers, from DGIST and KIST, added taurine to the perovskite. Taurine is an antioxidant (a chemical that blocks harmful reactions with oxygen), already familiar from energy drinks. Their study, published in Advanced Energy Materials, explains what goes wrong. Under light, the crystal produces 'superoxide', a reactive form of oxygen that attacks the material and starts a chain of breakdown. The taurine blocks the superoxide-forming path, so the attack never begins.\n\nIn tests, treated cells lasted about five times longer than untreated ones, and they also kept more of their original power. Because taurine is cheap and already made in large amounts for food, the treatment should be easy to add to production lines.\n\nPerovskite cells are seen as a low-cost rival to silicon (the material in most panels today). If they can be made to last, solar power could reach more places. The team still needs years of outdoor testing, but the result suggests that one common molecule may solve a very big problem.",
+      "passageCn": "用钙钛矿（一种把光变成电的廉价晶体）制成的太阳能电池有一个严重弱点。它们起初工作良好，但在强光下会很快退化。现在，韩国的一个研究团队找到了一种简单办法来减缓这种衰减：给晶体“喂”一种常见的天然物质。\n\n来自 DGIST 与 KIST 的研究人员把牛磺酸加入到钙钛矿中。牛磺酸是一种抗氧化剂（一种能阻止有害氧反应的化学物质），人们早已从能量饮料中熟悉它。他们发表在《先进能源材料》上的研究解释了问题出在哪里。在光照下，晶体会产生“超氧”，这是一种活性氧，会攻击材料，并引发一连串的分解。牛磺酸阻断了生成超氧的路径，因此这种攻击根本不会开始。\n\n在测试中，处理过的电池寿命约是未处理电池的五倍，而且它们还保留了更多原有的电力。由于牛磺酸便宜，而且食品工业已经大量生产，这种处理应该很容易加到现有的生产线上。\n\n钙钛矿电池被视为硅（当今大多数太阳能板所用的材料）的低成本竞争对手。如果能设法让它们更耐久，太阳能电力就可能覆盖更多地方。该团队仍需要多年户外测试，但这一结果表明，一种常见的分子或许能解决一个很大的问题。",
+      "questions": [
+        {
+          "q": "What is the main weakness of perovskite solar cells?",
+          "options": [
+            "They are too expensive to produce.",
+            "They lose power quickly, especially in strong sunlight.",
+            "They cannot turn light into electricity.",
+            "They only work at very low temperatures."
+          ],
+          "answer": 1,
+          "explain": "【细节理解】第一段指出这类电池“起初表现良好，但在强光下会很快退化”，即寿命短，故选 B；文中明确说钙钛矿“廉价”，与 A 相反，C、D 均无依据。"
+        },
+        {
+          "q": "What makes the treatment easy to use in factories?",
+          "options": [
+            "It replaces silicon completely.",
+            "It makes the solar cells much larger.",
+            "It has already been tested outdoors for years.",
+            "It uses a cheap substance that is already widely produced."
+          ],
+          "answer": 3,
+          "explain": "【推理判断】第三段说牛磺酸便宜，且食品工业已大量生产，所以容易加入现有生产线，故选 D；文中说仍需多年户外测试，排除 C；A、B 都未提及。"
+        },
+        {
+          "q": "In the passage, 'superoxide' is ______.",
+          "options": [
+            "a harmful form of oxygen that attacks the crystal",
+            "a kind of strong sunlight",
+            "a metal used in solar panels",
+            "a gas that the cell uses to store power"
+          ],
+          "answer": 0,
+          "explain": "【词义猜测】第二段把超氧解释为“一种攻击材料、引发分解链的活性氧”，故选 A；它不是阳光、金属或储能气体，B、C、D 都与上下文不符。"
+        },
+        {
+          "q": "What is the passage mainly about?",
+          "options": [
+            "How silicon solar panels are manufactured.",
+            "Why energy drinks are popular in South Korea.",
+            "A common natural substance that could make solar cells last much longer.",
+            "The best place to build solar farms in Korea."
+          ],
+          "answer": 2,
+          "explain": "【主旨大意】全文围绕“用牛磺酸处理钙钛矿电池、使寿命延长约五倍”展开，故选 C；硅电池制造、能量饮料和选址只是细节或无关内容。"
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "date": "2026-11",
+      "source": "ScienceAlert",
+      "site": "JWST 观测报道",
+      "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aebe28",
+      "tag": "天文",
+      "image": "dfy_r_jwst",
+      "title": "Webb telescope catches a 'forbidden' signal from the molecule that built the universe",
+      "titleCn": "韦布望远镜捕捉到“构成宇宙的分子”的“禁戒”信号",
+      "passage": "Astronomers have long called H3+ 'the molecule that built the universe'. It is a trihydrogen cation: three hydrogen atoms with a positive charge, and the simplest of its kind. In the cold clouds between the stars it reacts with almost anything it meets, starting the chemistry that leads to water and complex molecules. Without it, space would be far less rich in chemistry.\n\nYet one of its signals had never been seen. Because H3+ has no permanent dipole (a charge separation that lets a molecule give off light), it barely radiates when it turns. It can only send out a very weak 'forbidden' line, a change so unlikely that it almost never happens in a lab. Scientists predicted the line forty years ago, but no telescope was sensitive enough to catch it.\n\nNow the James Webb Space Telescope has recorded it, in the hot gas around a young star, ScienceAlert reports. The line appears at 16.3 micrometres (millionths of a metre), in the infrared (light beyond the red we can see). The team had to separate it from the glare of warmer hydrogen nearby.\n\nThe detection gives astronomers a way to measure how much H3+ exists in such clouds. Since this molecule controls so much chemistry, better measurements may change ideas about how stars and planets get their materials.",
+      "passageCn": "天文学家长期以来把 H3+ 称为“构成宇宙的分子”。它是一种三氢阳离子：三个氢原子带有正电荷，也是同类分子中最简单的一种。在恒星之间的冷云中，它会与遇到的几乎任何物质发生反应，启动通向水和复杂分子的化学过程。没有它，太空中的化学将远远没有这么丰富。\n\n然而，它的某一种信号此前从未被观测到。由于 H3+ 没有永久偶极（一种让分子能够发光的电荷分离），它旋转时几乎不辐射。它只能发出非常微弱的“禁戒”谱线，这是一种在实验室条件下几乎从不发生的跃迁。科学家四十年前就预言了这条谱线，但此前没有望远镜足够灵敏，能捕捉到它。\n\n现在，据 ScienceAlert 报道，詹姆斯·韦布空间望远镜在一颗年轻恒星周围的高温气体中记录到了它。这条谱线出现在 16.3 微米（百万分之一米）处，属于红外波段（超出我们可见红光的不可见光）。该团队还必须把它与附近更热的氢发出的强光分开。\n\n这一探测给了天文学家一种测量这类云中 H3+ 数量的方法。由于这种分子控制着如此多的化学过程，更精确的测量可能会改变我们对恒星和行星如何获得物质的认识。",
+      "questions": [
+        {
+          "q": "What is H3+?",
+          "options": [
+            "A molecule of three hydrogen atoms carrying a positive charge.",
+            "A single hydrogen atom with no charge.",
+            "A pair of hydrogen atoms, known as H2.",
+            "A kind of telescope used in space."
+          ],
+          "answer": 0,
+          "explain": "【细节理解】第一段明确 H3+ 是“带正电的三个氢原子组成的三氢阳离子”，故选 A；B 是单个氢原子，C 是 H2，D 把它与望远镜混淆。"
+        },
+        {
+          "q": "A 'forbidden' line is a signal that ______.",
+          "options": [
+            "comes from a place where light cannot travel",
+            "is produced only by human-made machines",
+            "comes from a change that almost never happens",
+            "is too dangerous for scientists to study"
+          ],
+          "answer": 2,
+          "explain": "【词义猜测】第二段把“禁戒”谱线解释为“一种在实验室里几乎从不发生的跃迁”，故选 C；“禁戒”并非指光无法到达、人造机器或危险，A、B、D 都曲解了词义。"
+        },
+        {
+          "q": "Why was the signal so hard to detect?",
+          "options": [
+            "Because H3+ exists only on Earth.",
+            "Because it is very weak and must be separated from nearby brighter light.",
+            "Because the Webb telescope cannot observe infrared light.",
+            "Because the molecule moves too fast for any telescope."
+          ],
+          "answer": 1,
+          "explain": "【推理判断】第二、三段说明 H3+ 几乎不辐射、信号极弱，团队还要把它与附近更热氢的强光分开，故选 B；韦布望远镜恰好在红外波段观测，A、C、D 与文意不符。"
+        },
+        {
+          "q": "Which is the best title for the passage?",
+          "options": [
+            "How the James Webb Space Telescope Was Built",
+            "Why Hydrogen Is the Lightest Element",
+            "Water Chemistry in the Clouds of Space",
+            "A Never-Before-Seen Signal from 'the Molecule That Built the Universe'"
+          ],
+          "answer": 3,
+          "explain": "【最佳标题】全文核心是韦布望远镜首次探测到 H3+ 的“禁戒”信号及其意义，D 最能概括；A、B、C 只是文中零散信息或外围背景。"
+        }
+      ]
+    },
+    {
+      "id": "r13",
+      "date": "2026-11",
+      "source": "CNR-IFN Trento",
+      "site": "意大利国家研究委员会",
+      "url": "https://www.cnr.it/",
+      "tag": "精密测量",
+      "image": "dfy_r_rotor",
+      "title": "A tiny rotor spins 2.3 million times a second without touching anything",
+      "titleCn": "微型转子每秒转230万次，却不接触任何东西",
+      "passage": "In Trento, Italy, a team at the CNR Institute of Photonics and Nanotechnology has built a tiny rotor (a part that spins) that floats in a magnetic field and turns 2.3 million times a second. At that speed, an ordinary bearing would destroy itself in moments.\n\nThe group avoided contact completely. A small magnetic sphere is held up by the Meissner effect, the same physics that lets a magnet float above a superconductor (a material with no resistance when cooled to 4 kelvin, near absolute zero). With nothing touching the rotor, the usual friction disappears. The remaining losses are tiny: collisions with gas molecules and slow internal heating.\n\nThe rotor was kept in a vacuum, so the first loss almost vanished, and the device holds its energy for more than a month. For a microscopic machine, that is extraordinary: the rotor can serve as an extremely sensitive probe.\n\nSuch a device has many uses. It can measure gas pressure accurately, and it offers physicists a clean test bed for basic questions. One is the search for axions, invisible particles that some theories propose to explain dark matter. That search needs instruments that respond to extremely weak effects.\n\nThe work, published in Science Advances, shows how far a simple idea can go when it is pushed to its limit.",
+      "passageCn": "在意大利特伦托，意大利国家研究委员会（CNR）光子学与纳米技术研究所的一个团队造出了一个微型转子（一个会旋转的部件），它悬浮在磁场中，每秒转 230 万次。在这样的速度下，普通轴承瞬间就会自我损毁。\n\n该团队完全避免了接触。一个磁性小球靠迈斯纳效应悬浮起来，这与让磁体浮在超导体（冷却到约 4 开尔文、接近绝对零度时没有电阻的材料）上方的物理原理相同。由于没有任何东西接触转子，通常的摩擦消失了。剩下的损耗很小：与气体分子的碰撞以及缓慢的内部发热。\n\n转子被置于真空中，因此第一种损耗几乎消失，该器件能保持其能量一个多月。对微型机器而言，这极不寻常：这个转子可以作为极其灵敏的探针。\n\n这样的器件有很多用途。它可以精确测量气体压力，也为物理学家提供了一个研究基础问题的干净测试平台。一个例子是寻找轴子，这是一些理论提出用来解释暗物质的不可见粒子。这类搜寻需要能对极微弱效应做出反应的仪器。\n\n这项发表在《科学进展》上的工作表明，一个简单的想法被推到极限时能走多远。",
+      "questions": [
+        {
+          "q": "How fast does the new rotor spin?",
+          "options": [
+            "230 times a second.",
+            "2,300 times a second.",
+            "2.3 million times a second.",
+            "230 million times a second."
+          ],
+          "answer": 2,
+          "explain": "【细节理解】第一段说转子每秒转 230 万次（即 2.3 MHz），故选 C；其余选项都是对这一数字的错误放大或缩小。"
+        },
+        {
+          "q": "The word 'bearing' in paragraph 1 most probably means ______.",
+          "options": [
+            "a part that supports a spinning object",
+            "the direction in which something moves",
+            "a kind of magnetic material",
+            "the sound made by a fast machine"
+          ],
+          "answer": 0,
+          "explain": "【词义猜测】由“摩擦”“在那种速度下瞬间损毁”以及后文“没有任何东西接触转子”可推知，bearing 指支撑旋转部件的零件（轴承），故选 A；与方向、磁性材料、声音无关。"
+        },
+        {
+          "q": "Why was the rotor kept in a vacuum?",
+          "options": [
+            "To make it spin more slowly.",
+            "To protect it from strong sunlight.",
+            "To measure the pressure of the air.",
+            "To reduce energy loss caused by collisions with gas molecules."
+          ],
+          "answer": 3,
+          "explain": "【推理判断】第二段说剩余损耗之一是与气体分子碰撞，第三段说抽成真空后这一损耗几乎消失，可见目的是减少碰撞造成的能量损失，故选 D；A 与事实相反，B 无依据，C 混淆了用途。"
+        },
+        {
+          "q": "What is the passage mainly about?",
+          "options": [
+            "How friction is measured in ordinary machines.",
+            "An almost friction-free spinning device and the uses it may have.",
+            "The discovery of dark matter in space.",
+            "Why Italian laboratories are better equipped."
+          ],
+          "answer": 1,
+          "explain": "【主旨大意】全文介绍磁悬浮微型转子的原理（无接触、无摩擦）、性能（能量可保持一个多月）与用途（精密测量、轴子搜寻），故选 B；A、C、D 只是枝节或无关内容。"
+        }
+      ]
+    },
+    {
+      "id": "r14",
+      "date": "2026-11",
+      "source": "Nature",
+      "site": "POSTECH × 三星研究院",
+      "url": "https://www.postech.ac.kr/eng/research/research_results.do?mode=view&articleNo=56069",
+      "tag": "显示技术",
+      "image": "dfy_r_ar",
+      "title": "A 1.5-millimetre lens makes AR glasses readable in all weather",
+      "titleCn": "1.5毫米镜片让AR眼镜全天候可读",
+      "passage": "Augmented reality (AR) glasses put digital information in front of your eyes while you look at the real world. They might show a street name or an arrow to your bus stop. Until now, however, such glasses have been heavy and thick, and their images fade in daylight. The problem is light: much of it is lost on its way through the lens, so too little reaches the eye.\n\nA team from POSTECH, working with Samsung Research, has now cut that loss. Their design, published in Nature, is a metasurface waveguide: a thin glass layer carrying a pattern of structures far smaller than a hair, which steer light through the glass. Because light is guided efficiently, a lens only 1.5 millimetres thick produces a bright image that stays clear even when the eye moves.\n\nIn a prototype, white text stayed readable over real scenery on a sunny day, while colour images appeared indoors. The thin lens also keeps them light enough to wear for hours.\n\nAll-weather clarity matters if AR glasses are ever to leave the laboratory. A device that works only in a dim room will not help a tourist in a strange city or a worker outdoors.\n\nCost remains an open question, but the glasses look less like a lab experiment and more like something people might wear.",
+      "passageCn": "增强现实（AR）眼镜在你观看真实世界的同时，把数字信息呈现在你眼前。它们可能显示一条街道名，或一个指向你公交站的箭头。然而到目前为止，这类眼镜又重又厚，而且其图像在日光下会变淡。问题出在光上：光在穿过镜片的过程中大量损失，因此到达眼睛的光太少。\n\n来自 POSTECH 的团队与三星研究院合作，如今减少了这种损耗。他们发表在《自然》上的设计是一种超表面波导：一层薄玻璃，上面带有比头发丝细得多的结构图案，这些结构引导光穿过玻璃。由于光被高效导引，仅 1.5 毫米厚的镜片就能产生明亮的图像，而且即使眼睛移动，图像也保持清晰。\n\n在一个原型中，白色文字在晴天户外的真实景物上依然可读，而彩色图像则在室内呈现。薄镜片还让眼镜足够轻，可以连续佩戴数小时。\n\n如果 AR 眼镜要真正走出实验室，全天候的清晰度很重要。只在昏暗房间里起作用的设备，帮不了身处陌生城市的游客，也帮不了在户外干活的工人。\n\n成本仍是一个未解的问题，但这款眼镜如今看起来不再像实验室实验，而更像人们真的可能戴上的东西。",
+      "questions": [
+        {
+          "q": "What problem with AR glasses does the new design solve?",
+          "options": [
+            "They are too small for most users.",
+            "They cannot display colour images at all.",
+            "They must always be connected to a phone.",
+            "They are thick and their images fade in daylight."
+          ],
+          "answer": 3,
+          "explain": "【细节理解】第一段指出旧式 AR 眼镜“又重又厚，图像在日光下变淡”，新设计正是解决镜片过厚与亮度不足的问题，故选 D；文中说原型室内可显示彩色图像，B 不成立。"
+        },
+        {
+          "q": "Why can the new lens be only 1.5 millimetres thick?",
+          "options": [
+            "Because the metasurface pattern guides light through the glass efficiently.",
+            "Because the glasses show less information on the screen.",
+            "Because the image is produced inside the wearer's eye.",
+            "Because the lens is made of water."
+          ],
+          "answer": 0,
+          "explain": "【推理判断】第二段说由于光被高效导引，仅 1.5 毫米厚的镜片就能产生明亮图像，故选 A；B、C、D 在文中都没有依据。"
+        },
+        {
+          "q": "What is the author's attitude towards the new glasses?",
+          "options": [
+            "Completely doubtful.",
+            "Hopeful, though cost and mass production remain unsolved.",
+            "Angry about the high price.",
+            "Uninterested."
+          ],
+          "answer": 1,
+          "explain": "【作者态度】末段说成本仍是问题，但眼镜“看起来不再像实验室实验，而更像人们真的可能戴上的东西”，语气积极而谨慎，故选 B；作者并未全盘否定、愤怒或漠不关心。"
+        },
+        {
+          "q": "Which is the best title for the passage?",
+          "options": [
+            "The History of Augmented Reality",
+            "How to Make Glass Lenses by Hand",
+            "Thinner Lenses Bring AR Glasses Closer to Everyday Use",
+            "Why Sunlight Harms Your Eyes"
+          ],
+          "answer": 2,
+          "explain": "【最佳标题】全文主线是用超表面波导把镜片做到 1.5 毫米厚，使 AR 眼镜在户外全天候清晰可用，C 最准确；A 范围过大，B、D 均非主题。"
+        }
+      ]
+    },
+    {
+      "id": "r15",
+      "date": "2026-11",
+      "source": "EurekAlert",
+      "site": "东京理科大学",
+      "url": "https://sciencesources.eurekalert.org/news-releases/1151272",
+      "tag": "纳米材料",
+      "image": "dfy_r_nanohoop",
+      "title": "Gold and copper cut a 10-step synthesis down to 8",
+      "titleCn": "金与铜把十步合成缩短到八步",
+      "passage": "Some of chemistry's most attractive structures are also the hardest to build. Take interlocked carbon nanohoops: rings of carbon atoms that pass through one another like the links of a chain, yet cannot be pulled apart. Each ring is only nanometres (billionths of a metre) wide. Chemists want them because the linked shape should bring unusual mechanical and electronic behaviour, and because linked rings are natural parts of future molecular machines.\n\nMaking them, however, has been slow and expensive. The rings must be closed around each other in the right order, and each step gives little product. A typical route needed over ten steps, and every extra step lowers the yield, so few labs tried.\n\nA team at Tokyo University of Science has now brought the route down to eight steps, EurekAlert reports. Their trick is to combine two kinds of reversible (able to form and break again) bonds, one with gold and one with copper. Because these bonds can rearrange themselves, the rings are guided into position instead of being forced, and much of the work can be done in one container.\n\nShorter routes mean more groups can make these rings and test what they can do. The method, published in Angewandte Chemie, may open the way to complex nanomaterials and to supramolecular nanomachines built from many molecules.",
+      "passageCn": "化学中一些最迷人的结构，也最难构建。以互锁碳纳米环为例：碳原子组成的环彼此穿过，像链条的环扣一样，却无法被拉开。每个环只有几纳米（十亿分之一米）宽。化学家想要它们，是因为这种互锁形状应该会带来不同寻常的机械和电子行为，而且互锁环是未来分子机器的天然组成部分。\n\n然而，制造它们既慢又昂贵。环必须按正确顺序彼此套合闭合，而每一步只能得到很少的产物。一条典型的路线需要十步以上，每多一步都会降低产率，因此很少有实验室愿意尝试。\n\n据 EurekAlert 报道，东京理科大学的一个团队如今把这条路线缩短到八步。他们的诀窍是把两种可逆（能够形成再断开）的键结合起来，一种用金，一种用铜。由于这些键可以自行重排，环被引导到正确位置，而不是被强行拉到位，而且许多工作可以在同一个容器中完成。\n\n更短的路线意味着更多研究组能制造这些环，并测试它们能做什么。这种方法发表在《德国应用化学》上，可能为复杂纳米材料以及由许多分子构成的超分子纳米机器开辟道路。",
+      "questions": [
+        {
+          "q": "What are interlocked carbon nanohoops?",
+          "options": [
+            "Long chains of metal atoms.",
+            "Rings of carbon atoms that can be easily pulled apart.",
+            "Rings of carbon atoms that pass through one another but cannot be separated.",
+            "Tiny machines that are already sold in shops."
+          ],
+          "answer": 2,
+          "explain": "【细节理解】第一段把互锁碳纳米环定义为“像链条环扣一样彼此穿过、却无法拉开的碳原子环”，故选 C；B 与“无法拉开”相反，A、D 无依据。"
+        },
+        {
+          "q": "Why did few laboratories try to make these nanohoops in the past?",
+          "options": [
+            "Because the rings were too small to be seen.",
+            "Because carbon is too expensive to buy.",
+            "Because the rings had no use in chemistry.",
+            "Because the route needed more than ten steps and gave low yields."
+          ],
+          "answer": 3,
+          "explain": "【推理判断】第二段说典型路线需要十步以上，每多一步都会降低产率，所以很少有实验室愿意尝试，故选 D；A、B、C 都曲解了原文。"
+        },
+        {
+          "q": "The word 'reversible' in paragraph 3 tells us that the bonds ______.",
+          "options": [
+            "can form and then break again",
+            "can never be changed",
+            "are too strong to break",
+            "only work at very high temperatures"
+          ],
+          "answer": 0,
+          "explain": "【词义猜测】第三段括号里已说明 reversible 指“能形成再断开”，正是这种可重排的键把环“引导”到位，故选 A；B、C 与其相反，D 无依据。"
+        },
+        {
+          "q": "What is the passage mainly about?",
+          "options": [
+            "How to recycle carbon nanomaterials.",
+            "A new eight-step method for building interlocked carbon nanohoops.",
+            "Why gold is more useful than copper.",
+            "The history of molecular machines."
+          ],
+          "answer": 1,
+          "explain": "【主旨大意】全文先讲互锁碳纳米环的价值与合成难点，再讲东京理科大学用金–铜双可逆键把路线缩到八步，B 概括最准；A、C、D 都是无关或枝节内容。"
+        }
+      ]
     }
   ]
 }
