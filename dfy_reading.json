@@ -1,0 +1,596 @@
+{
+  "version": 1,
+  "updated": "2026-12",
+  "reading": [
+    {
+      "id": "r01",
+      "date": "2026-11",
+      "source": "Nature Nanotechnology",
+      "tag": "生物医学",
+      "image": "dfy_r_implant",
+      "title": "Battery-free implant powered by sound",
+      "titleCn": "用声音供电的无电池植入物",
+      "passage": "A team at the Hong Kong Polytechnic University (PolyU) has developed a small medical implant that works without a battery. Instead of stored power, it uses ultrasound, sound waves that are too high for humans to hear, to generate electricity inside the body. The implant is also designed to break down naturally after its work is done, so patients may not need a second operation to remove it.\n\nThe device belongs to a fast-growing field called smart bioelectronics: miniature machines that can sit inside the body and report on its condition. In their study, published in Nature Nanotechnology, the researchers describe how the implant turns mechanical energy from ultrasound waves into a small electric current. That current is enough to run simple sensors and to send out information. A special optical part then lets doctors read the signal from outside the body with light, which means no wires pass through the skin.\n\nThe team says the design could be used to watch healing, measure pressure or track chemicals in tissue. Because the materials break down safely, the implant may one day help patients avoid the cost and risk of removal surgery.\n\n'We want medical devices to be invisible helpers,' one researcher said.",
+      "passageCn": "香港理工大学（PolyU）的一个研究团队研发出了一种小型医疗植入物，它在没有电池的情况下也能工作。它不依靠储存的电能，而是利用超声，也就是频率高到人耳听不见的声波，在人体内产生电流。这种植入物还被设计成在完成工作后自然分解，因此患者或许不必再做第二次手术把它取出来。\n\n该设备属于一个快速发展的领域，叫做智能生物电子学：这类微型机器可以留在体内，并报告身体的状况。在发表于《自然·纳米技术》的研究中，研究人员描述了这种植入物如何把超声波带来的机械能转化为微小的电流。这股电流足以驱动简单的传感器并发出信息。随后，一个特殊的光学部件让医生可以在体外用光读取信号，这意味着没有任何导线穿过皮肤。\n\n研究团队表示，这一设计可用于观察愈合情况、测量压力或追踪组织中的化学物质。由于这些材料能安全分解，该植入物有朝一日或可帮助患者免去取出手术的费用与风险。\n\n“我们希望医疗设备成为看不见的帮手，”一位研究人员说。",
+      "questions": [
+        {
+          "q": "What gives the implant its power?",
+          "options": [
+            "A battery stored inside it.",
+            "Heat from the human body.",
+            "Ultrasound waves.",
+            "Light from a lamp outside."
+          ],
+          "answer": 2,
+          "explain": "【细节理解】第一段明确说它不靠储存的电能，而是利用超声在体内发电，故选 C；电池、体温和外部灯光都不符合原文。"
+        },
+        {
+          "q": "How can doctors get information from the implant?",
+          "options": [
+            "By reading its signal with light.",
+            "By connecting wires through the skin.",
+            "By listening to it with a stethoscope.",
+            "By taking an X-ray picture."
+          ],
+          "answer": 0,
+          "explain": "【细节理解】第二段说特殊的光学部件让医生在体外用光读取信号，并强调没有导线穿过皮肤，故选 A 而非 B；听诊器和 X 光在文中没有出现。"
+        },
+        {
+          "q": "'break down' in paragraph 1 is closest in meaning to ______.",
+          "options": [
+            "stop working suddenly",
+            "become more expensive",
+            "send out a stronger signal",
+            "be slowly broken into harmless pieces"
+          ],
+          "answer": 3,
+          "explain": "【词义猜测】第一段说植入物完成工作后会 break down，患者不必再动手术取出，说明材料会逐渐分解成无害物质，故选 D；它不是指“突然停止工作”或“涨价”。"
+        },
+        {
+          "q": "What is the passage mainly about?",
+          "options": [
+            "How batteries are made in Hong Kong.",
+            "A new battery-free implant and its possible medical uses.",
+            "Why ultrasound is dangerous for patients.",
+            "The history of the Polytechnic University."
+          ],
+          "answer": 1,
+          "explain": "【主旨大意】全文围绕理大研发的无电池、可降解、可光学读取的植入物及其医疗前景展开，故选 B；其余选项要么只是细节，要么文中根本没提。"
+        }
+      ],
+      "url": "https://www.polyu.edu.hk/fs/news-and-events/polyu-science-in-the-news/2026/polyu-develops-battery-free-optically-readable-implant/",
+      "site": "香港理工大学官方新闻稿"
+    },
+    {
+      "id": "r02",
+      "date": "2026-10",
+      "source": "Nobel Prize 2026",
+      "tag": "神经科学",
+      "image": "dfy_r_nobel",
+      "title": "Nobel Prize honours the switch that lets light control neurons",
+      "titleCn": "诺贝尔奖表彰让光控制神经元的“开关”",
+      "passage": "The Nobel Prize in Physiology or Medicine 2026 has gone to Karl Deisseroth, Peter Hegemann and Georg Nagel for their work on light-gated ion channels and the method known as optogenetics.\n\nCells are surrounded by a thin membrane, a kind of skin that controls what enters and leaves. Ion channels are tiny gates in that skin. In the 1990s, Hegemann and Nagel studied a green alga, a simple water plant, and found a protein that opens when blue light shines on it. Later, Deisseroth showed that the gene for such a protein could be put into nerve cells. Once the gene is inside, a flash of light makes the cell switch on or off within milliseconds.\n\nThe technique gave scientists a switch for the brain. Before it, researchers could record what neurons did, but they could not easily decide when a particular cell should fire. Now they can turn one group of cells on and watch what an animal does. Optogenetics has been used to map the circuits behind sleep, memory and fear, and it is being tested as a possible treatment for blindness and epilepsy.\n\nThe prize committee said the three scientists changed how we study the brain. Their work also shows how curiosity about a single molecule can open a new field.",
+      "passageCn": "2026年诺贝尔生理学或医学奖授予卡尔·戴瑟罗斯（Karl Deisseroth）、彼得·黑格曼（Peter Hegemann）和格奥尔格·纳格尔（Georg Nagel），以表彰他们在光门控离子通道以及被称为“光遗传学”的方法上的开创性工作。\n\n细胞被一层薄薄的膜包围着，这层膜就像皮肤一样，控制着物质的进出。离子通道就是这层“皮肤”上的微小闸门。20世纪90年代，黑格曼和纳格尔研究了一种绿藻（一种简单的水生植物），发现了一种在蓝光照射下会打开的蛋白质。后来，戴瑟罗斯证明了可以把这种蛋白质的基因导入神经细胞。基因一旦进入细胞内部，一束闪光就能让细胞在几毫秒内开启或关闭。\n\n这项技术为科学家提供了一个控制大脑的开关。在此之前，研究人员能够记录神经元的活动，却难以决定某个特定细胞何时放电。现在，他们可以让一组细胞开启，并观察动物会做什么。光遗传学已被用于绘制睡眠、记忆和恐惧背后的神经回路，也正被试验作为治疗失明和癫痫的可能方法。\n\n诺贝尔奖委员会表示，这三位科学家改变了我们研究大脑的方式。他们的工作还说明，对单个分子的好奇心如何能够开辟出一个新的领域。",
+      "questions": [
+        {
+          "q": "What was the 2026 Nobel Prize in Physiology or Medicine awarded for?",
+          "options": [
+            "A new drug for Parkinson's disease.",
+            "The invention of a powerful microscope.",
+            "Studies of how green algae are farmed.",
+            "Work on light-gated ion channels and optogenetics."
+          ],
+          "answer": 3,
+          "explain": "【细节理解】第一段直接说明奖项授予三人在光门控离子通道和光遗传学方面的工作，故选 D；帕金森药物、显微镜和绿藻养殖都不是获奖原因。"
+        },
+        {
+          "q": "According to the passage, ion channels are ______.",
+          "options": [
+            "types of nerve cells",
+            "tiny gates in the cell membrane",
+            "flashes of blue light",
+            "genes that can be moved between cells"
+          ],
+          "answer": 1,
+          "explain": "【细节理解】第二段把离子通道比作细胞膜这层“皮肤”上的微小闸门，故选 B；神经细胞、蓝光和基因都是文中另外提到的概念，不能与离子通道混淆。"
+        },
+        {
+          "q": "Why did optogenetics change brain research?",
+          "options": [
+            "It made brain surgery unnecessary.",
+            "It recorded brain activity more cheaply.",
+            "It allowed scientists to control when particular neurons fire.",
+            "It cured blindness in animals."
+          ],
+          "answer": 2,
+          "explain": "【推理判断】第三段说过去能记录神经元活动却无法决定某个细胞何时放电，而现在可以让一组细胞开启，由此推断光遗传学带来了“控制放电时机”的能力，故选 C；文中只是说它正被试验用于治疗失明和癫痫，并未说已经治愈或取代手术。"
+        },
+        {
+          "q": "What is the author's attitude towards the prize-winning work?",
+          "options": [
+            "Admiring.",
+            "Doubtful.",
+            "Uninterested.",
+            "Critical."
+          ],
+          "answer": 0,
+          "explain": "【作者态度】文末称三人“改变了我们研究大脑的方式”，并称赞好奇心开辟了新领域，语气肯定赞赏，故选 A；文中没有质疑、冷漠或批评的措辞。"
+        }
+      ],
+      "url": "https://www.nobelprize.org/prizes/medicine/2026/",
+      "site": "诺贝尔奖官方网站"
+    },
+    {
+      "id": "r03",
+      "date": "2026-11",
+      "source": "Nature Photonics",
+      "tag": "光子学",
+      "image": "dfy_r_laser",
+      "title": "A tiny laser that can spot a single molecule",
+      "titleCn": "能发现单个分子的微型激光器",
+      "passage": "A team at the University of Exeter in Britain has built the world's first miniature laser able to detect a single molecule or ion. The work, reported in Nature Photonics, could lead to much earlier diagnosis of disease.\n\nThe device is smaller than a human hair. Its key part is a tiny ring, about ten micrometres across, made of a material that glows when light is pumped into it. Light travels around the ring again and again, and the ring acts like a mirror. In physics this is called a whispering-gallery effect, named after a round hall where even a whisper can travel along the wall.\n\nThe trouble was that a molecule near the ring used to disturb it, and the laser stopped. The Exeter group solved this by adding a thin layer of a special dye. Now the ring keeps working, and when a single ion or molecule binds to its surface, the colour of the laser light shifts, very slightly but clearly. A sensor reads that shift.\n\n'We can see one particle,' said the lead researcher. 'That means we can catch the first sign of a disease, when other tests still show nothing.' In the future the laser could be built into cheap testing kits.",
+      "passageCn": "英国埃克塞特大学的一个研究团队制造出了世界上第一台能够探测单个分子或离子的微型激光器。这项发表于《自然·光子学》的工作有望让疾病得到早得多的诊断。\n\n这个器件比一根头发还小。它的关键部件是一个微小的圆环，直径约十微米，由一种在光注入时会发光的材料制成。光在圆环中一圈又一圈地传播，圆环就像一面镜子。在物理学中，这被称为回音壁效应，它得名于一种圆形大厅——在那里，就连耳语也能沿着墙壁传开。\n\n难题在于，以前圆环旁只要出现一个分子就会干扰它，激光就会停止工作。埃克塞特团队通过添加一层特殊的染料薄膜解决了这个问题。现在圆环能持续工作，当单个离子或分子结合到圆环表面时，激光的颜色会发生极其微小但清晰的偏移。传感器负责读取这种偏移。\n\n“我们能看到单个粒子，”该研究负责人说，“这意味着，当其他检测还显示不出任何异常时，我们就能捕捉到疾病的最初迹象。”未来，这种激光器有望被装进廉价的检测试剂盒中。",
+      "questions": [
+        {
+          "q": "What is special about the laser built by the Exeter team?",
+          "options": [
+            "It is the first miniature laser that can detect a single molecule or ion.",
+            "It is the smallest computer in the world.",
+            "It can cure diseases without any drugs.",
+            "It works by sending sound waves into the body."
+          ],
+          "answer": 0,
+          "explain": "【细节理解】第一段指出它是世界上第一台能探测单个分子或离子的微型激光器，故选 A；它既不是计算机，也不能直接治病，更不靠声波工作。"
+        },
+        {
+          "q": "What problem did the team have to solve?",
+          "options": [
+            "The ring was too big to produce any light.",
+            "The special dye was too costly to make.",
+            "A molecule near the ring used to stop the laser working.",
+            "The sensor was too slow to record data."
+          ],
+          "answer": 2,
+          "explain": "【细节理解】第三段开头说，圆环附近出现分子曾会干扰圆环，使激光停止工作，这正是团队要解决的难题，故选 C；圆环很小、染料和传感器速度都不是文中的问题。"
+        },
+        {
+          "q": "Why does the change in the laser's colour matter?",
+          "options": [
+            "It makes the laser brighter than before.",
+            "It shows that a particle has attached to the ring's surface.",
+            "It proves that the dye is no longer needed.",
+            "It keeps the ring cool during tests."
+          ],
+          "answer": 1,
+          "explain": "【推理判断】文中说单个离子或分子结合到圆环表面时，激光颜色会偏移，传感器正是靠读取这种偏移来判断粒子的存在，故选 B；颜色变化与亮度、散热无关，染料则是必需部件。"
+        },
+        {
+          "q": "What is the best title for the passage?",
+          "options": [
+            "How a Whispering Gallery Was Built",
+            "The History of the University of Exeter",
+            "Why Dyes Are Dangerous",
+            "A Tiny Laser That Can Find a Single Molecule"
+          ],
+          "answer": 3,
+          "explain": "【主旨大意】全文介绍埃克塞特大学研制的可探测单个分子或离子的微型激光器及其医学前景，故选 D；回音壁效应只是文中说明原理的比喻，其余选项与主题无关。"
+        }
+      ],
+      "url": "https://news.exeter.ac.uk/faculty-of-health-and-life-sciences/first-microlasers-capable-of-detecting-individual-molecules-and-ions-could-one-day-aid-diagnosis/",
+      "site": "埃克塞特大学新闻稿"
+    },
+    {
+      "id": "r04",
+      "date": "2026-09",
+      "source": "Canadian Light Source",
+      "tag": "材料科学",
+      "image": "dfy_r_molecule",
+      "title": "Shape-shifting molecules make plastic soft but still conductive",
+      "titleCn": "形状会变的分子让塑料既柔软又能导电",
+      "passage": "Chemists at the University of Toronto have added a shape-changing molecule to plastic and made it softer without spoiling its ability to carry an electric current. Scientists call the molecule bullvalene. The study used X-ray light from the Canadian Light Source (CLS) to understand what happens inside the material.\n\nBullvalene is unusual. Its atoms do not stay in one place: the carbon skeleton breaks and re-forms many times a second, so millions of different shapes appear in a short time. This makes it flow like a liquid inside a solid.\n\nThe problem scientists faced for years was simple. To carry electricity, a plastic needs a stiff structure, and that stiffness also makes the material hard and breakable. Tools placed inside the body, such as pacemakers, need plastic that bends. The Toronto team found that a small amount of bullvalene works like a hinge, letting the material bend while leaving the path for electrons intact.\n\nTests showed that the new plastic was far more stretchy than the original and kept most of its conductivity. 'We can now design rubber-like electronics,' the researchers wrote. They hope that one day the plastic will be used in implants that move with the body instead of fighting against it.",
+      "passageCn": "多伦多大学的化学家把一种形状会变的分子加入塑料中，使塑料变得更柔软，同时又没有破坏它传导电流的能力。科学家把这种分子称为 bullvalene（一种形状不断变化的碳氢分子）。这项研究利用加拿大光源（CLS）发出的X射线，来了解材料内部发生了什么。\n\nbullvalene 很不寻常。它的原子不会停在原地：碳骨架每秒会断裂并重新组合很多次，因此短时间内就会出现数百万种不同的形状。这让它在固体内部像液体一样流动。\n\n科学家多年来面临的难题其实很简单。塑料要导电就需要有坚硬的骨架，而这种坚硬又让材料变得又硬又脆。放入人体内的器械，例如心脏起搏器，需要能弯曲的塑料。多伦多团队发现，少量的 bullvalene 就像一个铰链，让材料能够弯曲，同时让电子通行的路径保持完好。\n\n测试表明，这种新塑料比原来柔韧得多，并且保留了大部分导电性。“我们现在可以设计出像橡胶一样的电子产品，”研究人员写道。他们希望有朝一日这种塑料能用于那些随身体一起运动、而不是与身体对抗的植入物。",
+      "questions": [
+        {
+          "q": "What did the Toronto team add to plastic?",
+          "options": [
+            "A thin metal wire.",
+            "A shape-changing molecule.",
+            "A layer of water.",
+            "A kind of dye."
+          ],
+          "answer": 1,
+          "explain": "【细节理解】第一段说化学家把一种形状会变的分子（bullvalene）加入塑料，故选 B；金属丝、水和染料在文中都没有出现。"
+        },
+        {
+          "q": "Why was adding bullvalene a breakthrough?",
+          "options": [
+            "It made the plastic much cheaper to produce.",
+            "It made the plastic heavier and stronger.",
+            "It removed the need for electrons in the material.",
+            "It made the plastic bend while keeping its conductivity."
+          ],
+          "answer": 3,
+          "explain": "【推理判断】第三、四段说明过去塑料坚硬才能导电，而 bullvalene 像铰链一样让材料变柔韧，同时保留电子通路和大部分导电性，故选 D；文中没有提降低成本、增重或取消电子。"
+        },
+        {
+          "q": "'works like a hinge' in paragraph 3 means it ______.",
+          "options": [
+            "allows the material to bend",
+            "carries electricity across the plastic",
+            "makes the material much harder",
+            "stores energy for later use"
+          ],
+          "answer": 0,
+          "explain": "【词义猜测】铰链的作用是让连接的两部分可以转动、弯折，下文紧接着说“让材料能够弯曲”，故选 A；导电是电子通路的功劳，与铰链的比喻无关。"
+        },
+        {
+          "q": "Why is the new plastic suitable for pacemakers?",
+          "options": [
+            "It can be slowly eaten by the body.",
+            "It is stiffer than any other plastic.",
+            "It can bend and still carry current inside the body.",
+            "It works without any electricity."
+          ],
+          "answer": 2,
+          "explain": "【推理判断】第三、四段指出起搏器等体内器械需要能弯曲的塑料，而新材料又柔韧又能导电，正好满足要求，故选 C；它不能植入后被吃掉，也不需要更硬或不导电。"
+        }
+      ],
+      "url": "https://www.lightsource.ca/public/news/2026-27-q3-oct-dec/rubiks-cube-molecule-puts-the-stretch-in-next-gen-semiconductors.php",
+      "site": "Canadian Light Source"
+    },
+    {
+      "id": "r05",
+      "date": "2026-10",
+      "source": "Nanowerk",
+      "tag": "癌症研究",
+      "image": "dfy_r_vaccine",
+      "title": "Spacing out cancer antigens makes a stronger vaccine",
+      "titleCn": "把癌症抗原排得更密，让疫苗更有效",
+      "passage": "Cancer vaccines teach the body's defence system to recognise and attack tumour cells. One of the main difficulties is showing the immune system exactly what a cancer cell looks like. A new study, reported by Nanowerk, suggests that the answer may lie in how neatly the warning signs are arranged.\n\nThe warning signs are antigens, small pieces of protein that come from a tumour. Researchers built nanoparticles, tiny balls measured in billionths of a metre, and covered them with copies of a cancer antigen. By changing the production steps, they could control how densely the antigens sat on the surface, from sparse (few and far apart) to tightly packed.\n\nIn mice with melanoma (a serious skin cancer) and colon cancer, the densely packed particles produced the strongest immune response. Animals that received them formed more active T cells, the soldiers of the immune system, and their tumours grew more slowly. The team also found that spacing changed which kind of immune response appeared.\n\nThe particles are easy to adjust, so one day a doctor might put a patient's own tumour antigens onto them. The researchers stress that the work is at an early stage and that human trials are still needed. But they believe the idea of 'designing the surface' could make future cancer vaccines stronger.",
+      "passageCn": "癌症疫苗教会人体的防御系统识别并攻击肿瘤细胞。主要困难之一，是让免疫系统确切地知道癌细胞长什么样。据 Nanowerk 报道的一项新研究提出，答案也许就在于这些“警示标志”被排列得有多整齐。\n\n这些警示标志就是抗原，即来自肿瘤的小块蛋白质。研究人员制造了纳米颗粒（以十亿分之一米计量的微小球体），并在其表面覆盖上癌症抗原的副本。通过改变生产步骤，他们可以控制抗原在表面分布的密度，从稀疏（数量少、间隔远）到紧密排列。\n\n在患有黑色素瘤（一种严重的皮肤癌）和结肠癌的小鼠身上，排列紧密的颗粒引发了最强的免疫反应。接受这些颗粒的动物体内产生了更多活跃的T细胞，也就是免疫系统的“士兵”，它们的肿瘤也长得更慢。团队还发现，间隔会改变出现的是哪一种免疫反应。\n\n这些颗粒很容易调整，因此有朝一日医生或许可以把患者自己的肿瘤抗原放到颗粒上。研究人员强调，这项工作仍处于早期阶段，还需要进行人体试验。但他们相信，“设计表面”这一思路能让未来的癌症疫苗更强效。",
+      "questions": [
+        {
+          "q": "What did the researchers control on the nanoparticles?",
+          "options": [
+            "Their colour.",
+            "Their temperature in the body.",
+            "The density of the cancer antigens on them.",
+            "The number of T cells inside them."
+          ],
+          "answer": 2,
+          "explain": "【细节理解】第二段说研究者通过改变生产步骤，控制抗原分布在表面的密度，从稀疏到紧密排列，故选 C；颜色、温度以及颗粒内部装T细胞都与原文不符。"
+        },
+        {
+          "q": "Which particles produced the strongest immune response in mice?",
+          "options": [
+            "Those with antigens tightly packed.",
+            "Those with antigens few and far apart.",
+            "Those without any antigen at all.",
+            "Those made directly from cancer cells."
+          ],
+          "answer": 0,
+          "explain": "【细节理解】第三段明确说排列紧密（densely packed）的颗粒产生了最强的免疫反应，故选 A；抗原稀疏或完全没有抗原都得不到这一结果。"
+        },
+        {
+          "q": "What can we infer from the study?",
+          "options": [
+            "Cancer vaccines already work well in humans.",
+            "T cells make tumours grow faster.",
+            "Nanoparticles are too hard to adjust for use.",
+            "The spacing of antigens affects the immune response."
+          ],
+          "answer": 3,
+          "explain": "【推理判断】文中说不同间距引发不同种类、不同强弱的免疫反应，可推断抗原的排列方式影响免疫效果，故选 D；人体试验尚未进行、T细胞是免疫“士兵”，说明 A、B 错误，而颗粒“很容易调整”说明 C 错误。"
+        },
+        {
+          "q": "What is the author's attitude towards the new approach?",
+          "options": [
+            "Completely certain that it will cure cancer.",
+            "Hopeful but careful about its early stage.",
+            "Strongly against the use of nanoparticles.",
+            "Bored and uninterested in the topic."
+          ],
+          "answer": 1,
+          "explain": "【作者态度】作者一方面说该思路有望让癌症疫苗更强，另一方面强调研究仍在早期、需要人体试验，态度是“有希望但谨慎”，故选 B；文中既没有断言能治愈癌症，也没有反对或漠不关心。"
+        }
+      ],
+      "url": "https://www.nanowerk.com/category-nanoresearch.php",
+      "site": "Nanowerk 纳米科技新闻"
+    },
+    {
+      "id": "r06",
+      "date": "2026-08",
+      "source": "Nanowerk",
+      "tag": "人工智能",
+      "image": "dfy_r_ai2d",
+      "title": "AI finds 33 overlooked 2D materials",
+      "titleCn": "人工智能发现33种被忽视的二维材料",
+      "passage": "Two-dimensional (2D) materials are sheets only one or a few atoms thick. Graphene, a sheet of carbon, is the most famous, and it is stronger than steel and a superb conductor. Since graphene was isolated in 2004, scientists have searched for other 2D materials, but the search has been slow because each candidate must be made and tested by hand.\n\nA new project, reported by Nanowerk, shows how artificial intelligence (AI) can speed up this work. The team trained a computer model on existing data about layered crystals, the parents of 2D sheets. The model then screened a huge library of known compounds and predicted which ones could be peeled into stable sheets. It found 33 overlooked 2D materials that had received little or no attention.\n\nThe AI did more than sort data. It learned the rules that make a sheet stable and proposed combinations that do not exist in nature. Laboratory partners made and checked 11 of these designs, and most of them held together as predicted.\n\nSuch sheets could be used in batteries, sensors, water filters and flexible electronics. The researchers say the real gain is speed: a search that once took a PhD student years can now begin with a shortlist in days. The final judge is still the laboratory.",
+      "passageCn": "二维（2D）材料是只有一两个原子厚的薄片。最著名的是石墨烯，也就是一层碳原子薄片，它比钢还坚固，而且是极好的导体。自2004年石墨烯被分离出来以来，科学家一直在寻找其他二维材料，但寻找速度很慢，因为每一种候选材料都必须靠人工制备和测试。\n\n据 Nanowerk 报道，一个新项目展示了人工智能（AI）如何加快这项工作。研究团队利用有关层状晶体（二维薄片的“母体”）的现有数据训练了一个计算机模型。随后，该模型筛查了一个庞大的已知化合物库，预测其中哪些可以被剥离成稳定的薄片。它找出了33种被忽视的二维材料，这些材料此前很少或几乎没有受到关注。\n\n这个AI所做的不只是整理数据。它学会了让薄片保持稳定的规律，并提出了自然界中并不存在的组合。实验室的合作者制备并检验了其中11种设计，其中大多数都像预测的那样保持完整。\n\n这类薄片可用于电池、传感器、滤水器和柔性电子产品。研究人员表示，真正的收益在于速度：过去需要一位博士生花数年进行的搜寻，现在几天之内就能先得到一份候选清单。但最终把关的仍然是实验室。",
+      "questions": [
+        {
+          "q": "What are 2D materials?",
+          "options": [
+            "Balls made of carbon atoms.",
+            "Sheets only one or a few atoms thick.",
+            "Very long metal wires.",
+            "Materials that exist only in computer models."
+          ],
+          "answer": 1,
+          "explain": "【细节理解】第一段直接定义二维材料为只有一两个原子厚的薄片，故选 B；球形、长导线以及“只存在于电脑中”都与原文不符。"
+        },
+        {
+          "q": "What did the AI project achieve?",
+          "options": [
+            "It invented a new kind of battery for phones.",
+            "It made graphene without using any carbon.",
+            "It proved that no new 2D materials exist.",
+            "It found 33 overlooked 2D materials, and 11 of its designs were checked in the lab."
+          ],
+          "answer": 3,
+          "explain": "【细节理解】第二段说AI从已知化合物库中筛出33种被忽视的二维材料，第三段说实验室制备并检验了其中11种设计，故选 D；电池只是文中提到的潜在用途（A 错）；文中从未说可以不用碳制造石墨烯（B 错）；AI 恰恰发现了新的二维材料，所以 C 项“不存在新的二维材料”与原文相反。"
+        },
+        {
+          "q": "'The final judge is still the laboratory' means that ______.",
+          "options": [
+            "machines can never be trusted",
+            "the laboratory decides which scientist gets paid",
+            "AI predictions must be confirmed by making and testing the materials",
+            "AI will soon replace all laboratories"
+          ],
+          "answer": 2,
+          "explain": "【推理判断】前文说实验室检验了AI的设计，多数与预测一致，因此这句话强调AI只是预测，最终仍要靠实验来验证真假，故选 C；文中并未否定机器或预言AI取代实验室。"
+        },
+        {
+          "q": "What is the passage mainly about?",
+          "options": [
+            "How AI is speeding up the discovery of new 2D materials.",
+            "How graphene was discovered in 2004.",
+            "Why batteries will replace flexible electronics.",
+            "The dangers of artificial intelligence in science."
+          ],
+          "answer": 0,
+          "explain": "【主旨大意】全文以石墨烯为背景，重点介绍AI如何筛查、设计并加速新二维材料的发现，故选 A；石墨烯只是引子，其余选项与文章主题不符。"
+        }
+      ],
+      "url": "https://www.nanowerk.com/category-nanoresearch.php",
+      "site": "Nanowerk 纳米科技新闻"
+    },
+    {
+      "id": "r07",
+      "date": "2026-09",
+      "source": "arXiv",
+      "tag": "AI+量子",
+      "image": "dfy_r_quantum",
+      "title": "An AI scientist runs a quantum diamond microscope on its own",
+      "titleCn": "AI科学家独立操作量子金刚石显微镜",
+      "passage": "Most AI systems in science help with one task, such as cleaning data or drawing a chart. A new system described on arXiv goes much further. It acts as an 'end-to-end AI scientist': it plans an experiment, runs a quantum diamond microscope, reads the results and writes a mineralogical explanation (a report about which minerals the rock contains), all without a human taking part.\n\nThe microscope is a special instrument. A tiny diamond with imperfections in its crystal lattice (the regular pattern of its atoms) can sense very weak magnetic fields. By moving the diamond across a rock sample, the machine maps where magnetic minerals sit. Such maps matter, because magnetic minerals record the history of rocks and help in the search for useful deposits.\n\nIn the test, the AI chose where to measure, adjusted the settings, recognised the patterns it saw and produced a short scientific report. Experts who checked the report said its conclusions were reasonable. The whole study, from first measurement to final explanation, took hours rather than weeks.\n\nThe authors admit that the system is narrow: it cannot yet design a new instrument or ask a completely new question. They describe it as a first step towards self-driving laboratories, where machines do the routine work and people spend their time on ideas.",
+      "passageCn": "科学界的大多数AI系统只帮助完成一项任务，比如清理数据或绘制图表。arXiv 上描述的一个新系统则走得远得多。它扮演“端到端AI科学家”的角色：规划实验、操作量子金刚石显微镜、读取结果，并写出矿物学解释（一份说明岩石中含有哪些矿物的报告），全程没有人类参与。\n\n这台显微镜是一种特殊仪器。一颗晶格（原子排列的规则图案）中存在缺陷的微小金刚石，能够感知极其微弱的磁场。机器让金刚石扫过岩石样本，从而绘出磁性矿物所在位置的分布图。这类图谱很重要，因为磁性矿物记录着岩石的历史，并有助于寻找有用的矿藏。\n\n在测试中，AI自己决定测量哪里、调整设置、识别它看到的图案，并生成了一份简短的科研报告。核查该报告的专家表示，其结论是合理的。整个研究从第一次测量到最终解释，只用了几个小时，而不是几周。\n\n作者承认，这个系统的能力还很“窄”：它还不能设计新仪器，也不能提出全新的问题。他们把它描述为迈向“自动驾驶实验室”的第一步——在这样的实验室里，机器做常规工作，而人把时间花在想法上。",
+      "questions": [
+        {
+          "q": "What makes the system an 'end-to-end AI scientist'?",
+          "options": [
+            "It can plan, run, read and explain an experiment without humans taking part.",
+            "It only cleans data for other scientists.",
+            "It writes news reports for the public.",
+            "It has designed several new microscopes."
+          ],
+          "answer": 0,
+          "explain": "【细节理解】第一段用四个动作说明它“端到端”：规划实验、操作显微镜、读取结果、写出解释，且全程无人类参与，故选 A；它不只清理数据，也不写新闻，更没能设计新仪器。"
+        },
+        {
+          "q": "What can the diamond in the microscope do?",
+          "options": [
+            "It can cut rock samples into thin slices.",
+            "It can store large amounts of data.",
+            "It can sense very weak magnetic fields.",
+            "It can produce bright blue light."
+          ],
+          "answer": 2,
+          "explain": "【细节理解】第二段说晶格有缺陷的微小金刚石能感知极微弱的磁场，故选 C；切割、储存数据和发光在文中都没有提到。"
+        },
+        {
+          "q": "'narrow' in the last paragraph means ______.",
+          "options": [
+            "small in width",
+            "very difficult to use",
+            "fast but not accurate",
+            "limited in what it can do"
+          ],
+          "answer": 3,
+          "explain": "【词义猜测】下文用冒号解释它“还不能设计新仪器或提出全新问题”，可见 narrow 说的是能力范围有限，而不是物理宽度，故选 D。"
+        },
+        {
+          "q": "What do the authors think of their system?",
+          "options": [
+            "It is already better than human scientists.",
+            "It is a useful first step but still limited.",
+            "It will replace all laboratories next year.",
+            "It was a failure and should be dropped."
+          ],
+          "answer": 1,
+          "explain": "【推理判断】作者既肯定它是迈向自驱动实验室的第一步，又承认它能力很窄，因此态度是“有用的起步但仍有限”，故选 B；文中没有自夸超越人类、预言明年取代实验室或否定整个工作。"
+        }
+      ],
+      "url": "https://arxiv.org/abs/2611.36672",
+      "site": "arXiv 预印本"
+    },
+    {
+      "id": "r08",
+      "date": "2026-11",
+      "source": "Interesting Engineering",
+      "tag": "生物采矿",
+      "image": "dfy_r_microbe",
+      "title": "Engineered microbes find gold in a few hours",
+      "titleCn": "工程化微生物几小时内就能找到黄金",
+      "passage": "Finding gold used to mean digging, washing and waiting. Modern exploration is smarter, but it still depends on chemistry and time: a rock sample may take weeks to analyse. A company working with engineered microbes says it can do the job in a few hours.\n\nMicrobes are living things too small to see, such as bacteria. Some of them naturally hold on to metal atoms and even turn dissolved metal into tiny solid particles. Engineers have changed the genes of these bacteria so that the process happens faster and produces a signal that can be measured. A drop of water from soil is added to the microbes; if the target metal is present, the bacteria report it, and the amount of signal shows how much metal there is.\n\nIn field tests, the method found gold and several critical minerals, metals that industry needs but that are often in short supply. The team says the test is cheap, needs little equipment and can be used far from a laboratory.\n\nCritics note that the results are early and must be compared with standard methods. Even so, the idea is appealing: biology has been handling metals for billions of years, and we are only now learning to ask it questions.",
+      "passageCn": "过去找金矿意味着挖掘、淘洗和等待。现代勘探更聪明了，但它仍然依赖化学和时间的投入：分析一个岩石样本可能需要好几周。一家使用工程化微生物的公司表示，它能在几个小时内完成这项工作。\n\n微生物是肉眼看不见的生物，比如细菌。有些微生物天生会吸附金属原子，甚至把溶解的金属变成微小的固体颗粒。工程师改变了这些细菌的基因，使这一过程发生得更快，并产生一种可以测量的信号。把一滴取自土壤的水加入微生物中；如果存在目标金属，细菌就会“报告”出来，信号的大小则显示金属含量的多少。\n\n在野外测试中，这种方法找到了黄金和几种关键矿物，即工业需要但常常供应不足的金属。团队表示，这种检测成本低、所需设备少，而且可以在远离实验室的地方使用。\n\n批评者指出，这些结果还很初步，必须与标准方法进行对比。即便如此，这个想法仍然很吸引人：生物学处理金属已有数十亿年，而我们直到现在才学会向它提问。",
+      "questions": [
+        {
+          "q": "How do the engineered bacteria show that a metal is present?",
+          "options": [
+            "They change colour in sunlight.",
+            "They move quickly towards the metal.",
+            "They die as soon as they touch gold.",
+            "They produce a signal that can be measured."
+          ],
+          "answer": 3,
+          "explain": "【细节理解】第二段说改造后的细菌使过程加快，并产生“可以测量的信号”，信号大小还反映金属含量，故选 D；变色、移动和死亡在文中都没有出现。"
+        },
+        {
+          "q": "What is the main advantage of the new test?",
+          "options": [
+            "It can turn any rock into gold.",
+            "It is much faster and can be used far from a laboratory.",
+            "It works without using any bacteria.",
+            "It is more accurate than every laboratory method."
+          ],
+          "answer": 1,
+          "explain": "【推理判断】文章反复对比“数周”和“几小时”，并说它便宜、设备少、可在远离实验室的地方使用，可知主要优势是速度快且能野外使用，故选 B；它只找矿不造金，也离不开细菌，准确性还有待与标准方法比较，排除 A、C、D。"
+        },
+        {
+          "q": "'critical minerals' in paragraph 3 refers to metals that ______.",
+          "options": [
+            "industry needs but are often in short supply",
+            "are dangerous to touch",
+            "can be found only in laboratories",
+            "are too soft to be used in industry"
+          ],
+          "answer": 0,
+          "explain": "【词义猜测】原文紧跟其后用同位语解释：工业需要但常常供应不足的金属，故选 A；critical 在这里不是“危险”或“关键到只在实验室出现”的意思。"
+        },
+        {
+          "q": "What is the author's attitude towards the method?",
+          "options": [
+            "Blindly enthusiastic.",
+            "Completely opposed.",
+            "Interested but aware of its limits.",
+            "Cold and uninterested."
+          ],
+          "answer": 2,
+          "explain": "【作者态度】作者既说这个想法“很吸引人”，又引用批评者指出结果还很初步、需与标准方法对比，可见态度是有兴趣但不失谨慎，故选 C；文中没有盲目吹捧、强烈反对或冷漠。"
+        }
+      ],
+      "url": "https://interestingengineering.com/science",
+      "site": "Interesting Engineering 科学版"
+    },
+    {
+      "id": "r09",
+      "date": "2026-12",
+      "source": "Interesting Engineering",
+      "tag": "海洋生态",
+      "image": "dfy_r_reef",
+      "title": "A 1,030-foot ocean liner becomes the world's largest artificial reef",
+      "titleCn": "一艘1030英尺长的远洋客轮成为世界最大人工鱼礁",
+      "passage": "For nearly seventy years the SS United States was a record breaker. The ocean liner, 1,030 feet (about 314 metres) long, crossed the Atlantic faster than any other passenger ship, a record it still holds. In 2026 the ship began a new life at the bottom of the sea, about 20 miles off the coast of Florida.\n\nAfter years of rust and failed plans to save it, the ship was cleaned and towed to its final place, then deliberately sunk. Divers and robots prepared the hull (the body of the ship) by removing oil and loose material so that nothing harmful would leak. Now the ship lies in the sand and serves as an artificial reef.\n\nA reef is a natural home for sea life, but flat sandy ground offers little shelter. Large structures give fish somewhere to hide, feed and breed. Biologists expect the ship to become the largest artificial reef in the world, with corals, sponges and thousands of fish moving in over the next few years.\n\nNot everyone is happy. Some fishing groups worry about new rules around the site, and some scientists say artificial reefs cannot replace damaged natural ones. Supporters answer that the ship was going to be cut up for scrap anyway, so the sea gains more than it loses.",
+      "passageCn": "近七十年来，SS United States（“美国号”）一直是一艘不断破纪录的船。这艘远洋客轮长1,030英尺（约314米），横渡大西洋的速度比任何其他客船都快，这一纪录至今仍由它保持。2026年，这艘船在海底开始了新的生命，位置在佛罗里达海岸约20英里处。\n\n在经历了多年锈蚀和多次拯救计划失败之后，这艘船被清理干净，被拖到它最终的位置，然后被有意凿沉。潜水员和机器人对船体（船的主体）做了处理，清除油料和松散杂物，以免有有害物质泄漏。现在，这艘船躺在沙地上，充当人工鱼礁。\n\n鱼礁是海洋生物天然的家，但平坦的沙地能提供的庇护很少。大型结构给鱼提供了躲藏、觅食和繁殖的地方。生物学家预计，这艘船将成为世界上最大的人工鱼礁，未来几年里会有珊瑚、海绵和成千上万条鱼迁入。\n\n并非所有人都感到满意。一些渔业团体担心沉船地点周边的新规定，一些科学家则表示人工鱼礁无法替代受损的天然鱼礁。支持者回应说，这艘船反正也要被拆解当废铁卖掉，所以海洋得到的比失去的更多。",
+      "questions": [
+        {
+          "q": "How long is the SS United States?",
+          "options": [
+            "About 20 miles.",
+            "About 70 metres.",
+            "About 314 metres.",
+            "About 1,030 metres."
+          ],
+          "answer": 2,
+          "explain": "【细节理解】第一段说船长1,030英尺，并在括号中给出约314米，故选 C；20英里是沉船离海岸的距离（A 错）；70 是它保持纪录的年数，不是长度（B 错）；1,030 是英尺数而不是米数（D 错）。"
+        },
+        {
+          "q": "What was done to the ship before it was sunk?",
+          "options": [
+            "Harmful material such as oil was removed.",
+            "It was turned into a floating museum.",
+            "It was cut into small pieces of scrap.",
+            "It was filled with heavy concrete."
+          ],
+          "answer": 0,
+          "explain": "【细节理解】第二段说潜水员和机器人清除船上的油料和松散杂物，以免有害物质泄漏，故选 A；改成博物馆的计划失败，船是被整体凿沉而非切碎，也没有灌混凝土。"
+        },
+        {
+          "q": "Why will sea life benefit from the ship?",
+          "options": [
+            "It brings food from the coast of Florida.",
+            "It provides shelter on flat sandy ground.",
+            "It makes the sea water much warmer.",
+            "It stops all fishing near the coast."
+          ],
+          "answer": 1,
+          "explain": "【推理判断】第三段指出平坦沙地缺少庇护，而大型结构能给鱼提供躲藏、觅食和繁殖的场所，可推断沉船为海洋生物提供了栖息空间，故选 B；其余选项在文中没有依据。"
+        },
+        {
+          "q": "How does the author present the project?",
+          "options": [
+            "Only the supporters' views.",
+            "Only the critics' views.",
+            "As a complete failure.",
+            "Both the benefits and the worries."
+          ],
+          "answer": 3,
+          "explain": "【推理判断】文章先讲沉船如何成为大型人工鱼礁及生态好处，末段又写渔业团体的担忧和科学家的质疑，并给出支持者的回应，呈现正反两面，故选 D。"
+        }
+      ],
+      "url": "https://interestingengineering.com/science",
+      "site": "Interesting Engineering 科学版"
+    },
+    {
+      "id": "r10",
+      "date": "2026-10",
+      "source": "Science / AAAS",
+      "tag": "脑科学",
+      "image": "dfy_r_brain",
+      "title": "Reaching deep brain areas without surgery",
+      "titleCn": "不做手术也能刺激大脑深部",
+      "passage": "Doctors can already treat some brain diseases by placing electrodes deep inside the brain. The method, called deep brain stimulation (DBS), works well for Parkinson's disease, but it requires surgery: a hole is drilled in the skull and wires are pushed through the brain. The risk is small but real, and many patients refuse the operation.\n\nA new human study, reported by Science, tests a way around the problem. The idea is simple in principle. Two weak electric currents are sent from electrodes placed on the skin of the head, one on each side. Each current alone is too weak to excite brain cells. But where the two paths cross, deep in the brain, they add up to a 'collision current' strong enough to change the activity of the cells there.\n\nThe researchers tested the method on patients with epilepsy (a condition that causes repeated seizures, or sudden attacks of uncontrolled brain activity). They found that the deeper target could be reached and that the procedure was safe in the short term. Some brain activity patterns changed as expected.\n\nMuch remains unknown, including how long the effect lasts and which patients will benefit most. But the study suggests that deep brain areas may not always require deep surgery.",
+      "passageCn": "医生已经可以通过在大脑深处放置电极来治疗某些脑部疾病。这种方法叫做脑深部电刺激（DBS），对帕金森病效果良好，但它需要手术：在头骨上钻一个孔，再把导线穿过大脑。风险虽小却真实存在，许多患者因此拒绝接受手术。\n\n据《科学》杂志报道，一项新的人体研究测试了一种绕开这个问题的办法。原理其实很简单。从头皮上放置的电极各送入一股微弱的电流，左右两侧各一个。单独一股电流太弱，不足以兴奋脑细胞。但在两条路径于大脑深处交叉的地方，它们叠加成一股“碰撞电流”，强度足以改变那里细胞的活动。\n\n研究人员在癫痫患者（癫痫是一种会引起反复发作的疾病，即大脑活动突然失控的发作）身上测试了这种方法。他们发现，更深的靶点可以被触及，而且该操作在短期内是安全的。一些脑活动模式也如预期那样发生了变化。\n\n仍有很多问题未知，包括效果能持续多久，以及哪些患者受益最大。但这项研究表明，大脑深部区域也许并不总是需要“深部手术”。",
+      "questions": [
+        {
+          "q": "What is the main advantage of the new method?",
+          "options": [
+            "It is cheaper than taking medicine.",
+            "It needs no surgery at all.",
+            "It works faster than any drug.",
+            "It can cure Parkinson's disease completely."
+          ],
+          "answer": 1,
+          "explain": "【细节理解】第一段指出传统 DBS 需要开颅钻孔，患者因此拒绝手术；新方法把电极贴在头皮上，从而避开了手术，故选 B；文中没有把它与药物比较，也没有说能彻底治愈帕金森病。"
+        },
+        {
+          "q": "Where do the two currents add up?",
+          "options": [
+            "On the skin of the head.",
+            "In the spinal cord.",
+            "Inside the electrodes themselves.",
+            "Deep in the brain where the two paths cross."
+          ],
+          "answer": 3,
+          "explain": "【细节理解】第二段说两股电流在“大脑深处路径交叉的地方”叠加成碰撞电流，故选 D；头皮上只是电极放置处，脊髓和电极内部都没有提到。"
+        },
+        {
+          "q": "The 'collision current' refers to ______.",
+          "options": [
+            "a single very strong current from one electrode",
+            "the electricity produced by brain cells themselves",
+            "two weak currents meeting and adding up deep in the brain",
+            "a current that damages the skull"
+          ],
+          "answer": 2,
+          "explain": "【词义猜测】原文说每侧电流单独都太弱，只有两条路径在大脑深处相交时才叠加变强，因此碰撞电流指的是两股弱电流的叠加，故选 C，而非单股强电流或脑细胞自发电。"
+        },
+        {
+          "q": "What can we infer about the new method?",
+          "options": [
+            "More research is needed before it is widely used.",
+            "It is already a standard treatment for epilepsy.",
+            "It has completely replaced deep brain stimulation.",
+            "It has no effect on brain activity at all."
+          ],
+          "answer": 0,
+          "explain": "【推理判断】末段说“仍有很多问题未知”，包括效果持续时间与适用人群，可见该技术还处在研究阶段，离广泛应用尚需更多研究，故选 A；文中并未称它已成标准疗法或取代 DBS，且脑活动确有改变，排除 B、C、D。"
+        }
+      ],
+      "url": "https://www.science.org/news",
+      "site": "Science / AAAS 新闻"
+    }
+  ]
+}
