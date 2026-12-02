@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updated": "2026-12",
   "reading": [
     {
@@ -884,6 +884,65 @@
           ],
           "answer": 1,
           "explain": "【主旨大意】全文先讲互锁碳纳米环的价值与合成难点，再讲东京理科大学用金–铜双可逆键把路线缩到八步，B 概括最准；A、C、D 都是无关或枝节内容。"
+        }
+      ]
+    },
+    {
+      "id": "r16",
+      "date": "2026-10",
+      "source": "Nature",
+      "site": "牛津大学",
+      "url": "https://e3.eurekalert.org/specialtopic/tech/home",
+      "tag": "新材料",
+      "image": "https://raw.githubusercontent.com/FishDoge9/dfy-reading/main/dfy_r_panel.png",
+      "title": "A new semiconductor that catches more sunlight",
+      "titleCn": "能捕获更多阳光的新型半导体",
+      "passage": "Solar panels have become much cheaper in the past ten years, but they still waste a lot of the light that falls on them. A normal solar cell can only use a limited part of the sun's spectrum: light with too little energy passes straight through, and light with too much energy loses the extra as heat. Both losses limit how much electricity a panel can make.\n\nNow a team led by the University of Oxford has found a new semiconductor that gets around one of these limits. The material is a kind of crystal built from two different parts, and its structure lets it turn more of the incoming light into useful charge. In tests, devices made with it produced a higher output than similar devices built with ordinary materials.\n\nThe results were published in Nature. The researchers say the finding does not mean solar panels will change overnight. Factories are built around existing materials, and a new semiconductor has to be cheap, stable and easy to make in large sheets before industry will use it.\n\nStill, the work matters because it points to a way of designing light-harvesting materials rather than finding them by trial and error. 'We are learning the rules,' one of the authors said. 'Once you know the rules, you can design the material you need.'",
+      "passageCn": "过去十年里，太阳能电池板便宜了很多，但它们仍然会浪费大量照在板上的阳光。普通太阳能电池只能利用太阳光谱中有限的一部分：能量太低的光会直接穿过去，而能量太高的光则会把多余的能量以热的形式损失掉。这两种损失都限制了电池板能发出的电量。\n\n如今，由牛津大学牵头的一个研究团队发现了一种新型半导体，它绕开了上述限制中的一个。这种材料是由两种不同部分构成的一种晶体，其结构使它能够把更多入射光转化为有用的电荷。在测试中，用它制成的器件比用普通材料制成的同类器件输出更高。\n\n这些结果发表在《自然》杂志上。研究人员表示，这一发现并不意味着太阳能电池板会一夜之间改头换面。工厂是围绕现有材料建立起来的，而一种新半导体必须便宜、稳定、并且容易做成大面积薄片，工业界才会采用它。\n\n尽管如此，这项工作依然重要，因为它指出了一条途径：去设计捕光材料，而不是靠反复试错去碰运气。“我们正在弄清其中的规律，”其中一位作者说，“一旦你掌握了规律，你就能设计出你需要的材料。”",
+      "questions": [
+        {
+          "q": "What does the passage say is one problem with normal solar cells?",
+          "options": [
+            "They are too expensive to build.",
+            "They waste part of the light they receive.",
+            "They cannot work in cold weather.",
+            "They need too much space to install."
+          ],
+          "answer": 1,
+          "explain": "【细节理解】第一段明确说普通太阳能电池只能利用太阳光谱中有限的一部分，能量太低的光直接穿过、太高的变成热，这两种损失都限制了发电量，即\"会浪费一部分接收到的光\"，故选 B。A 与原文相反（原文说电池板变便宜了），C、D 文中都没提。"
+        },
+        {
+          "q": "What can be inferred about the new semiconductor from paragraph 3?",
+          "options": [
+            "It is already used in large factories.",
+            "It is cheaper than any ordinary material.",
+            "It may help panels produce more electricity.",
+            "It works well even without sunlight."
+          ],
+          "answer": 2,
+          "explain": "【推理判断】第三段说用它做的器件\"输出更高\"，输出即发电量，因此可推知它有望让电池板发更多电，故选 C。A 与原文相反（原文说不会一夜改变、工厂仍围绕现有材料），B 原文只说\"必须便宜\"是未来要求而非已经更便宜，D 捕光材料没有光就无法工作。"
+        },
+        {
+          "q": "The phrase \"gets around\" in paragraph 2 is closest in meaning to ______.",
+          "options": [
+            "avoids",
+            "increases",
+            "repeats",
+            "explains"
+          ],
+          "answer": 0,
+          "explain": "【词义猜测】该短语的宾语是\"这些限制中的一个\"，后文说这种材料能把更多光变成电荷，说明它是\"绕开/避开\"了限制，故选 A（避开）。B 增加、C 重复、D 解释都不能与\"限制\"搭配表达这个意思。"
+        },
+        {
+          "q": "Which of the following is the best title for the passage?",
+          "options": [
+            "Why Solar Panels Are So Expensive",
+            "How Factories Make Large Crystals",
+            "The History of Semiconductors",
+            "A New Material That May Improve Solar Panels"
+          ],
+          "answer": 3,
+          "explain": "【主旨大意】全文围绕\"牛津团队发现新型半导体、可提高太阳能电池输出\"展开，并说明其意义与仍需解决的问题，故选 D。A 原文说电池板变便宜了，C 全文并非讲半导体发展史，B 只是在第三段顺带提到工厂，都不是主旨。"
         }
       ]
     }
