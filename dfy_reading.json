@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "updated": "2026-12",
   "reading": [
     {
@@ -943,6 +943,301 @@
           ],
           "answer": 3,
           "explain": "【主旨大意】全文围绕\"牛津团队发现新型半导体、可提高太阳能电池输出\"展开，并说明其意义与仍需解决的问题，故选 D。A 原文说电池板变便宜了，C 全文并非讲半导体发展史，B 只是在第三段顺带提到工厂，都不是主旨。"
+        }
+      ]
+    },
+    {
+      "id": "r17",
+      "date": "2026-11",
+      "source": "Nature",
+      "site": "Nature 659, 8141",
+      "url": "https://www.nature.com/nature/volumes/659/issues/8141",
+      "tag": "有机化学",
+      "image": "https://raw.githubusercontent.com/FishDoge9/dfy-reading/main/dfy_r_spiro.png",
+      "title": "One inserted carbon atom shortens the road to spirocyclic molecules",
+      "titleCn": "插入一个碳原子，缩短通往螺环分子的路",
+      "passage": "Building a complex molecule usually means adding one piece at a time, and every extra step costs time and money. Chemists in Europe have now reported a much shorter route to spirocyclics, ring-shaped molecules in which two rings share a single atom.\n\nIn such a molecule the two rings meet at one shared carbon atom. The shape is rigid and strongly three-dimensional, exactly what drug designers want: a stiff frame that holds chemical groups in precise positions. Until now they were usually assembled in long sequences of eight steps or more.\n\nThe team takes a ring that already contains an oxygen atom and inserts one carbon atom into it. That insertion enlarges a six-membered ring and releases strain, the built-up tension in a bent ring. The energy then drives the ring to fold into the spiro shape. 'We do not build the second ring,' one author said. 'We let the molecule build it.'\n\nThe reaction runs at room temperature, uses cheap reagents (chemicals that start a reaction) and tolerates many common chemical groups, so it can be applied late in a synthesis, when a molecule is already valuable. The group has made over forty spirocyclic products, including fragments of known drug candidates. Industrial chemists call the work a practical gift: shorter routes mean less purification and less waste.",
+      "passageCn": "合成一个复杂的分子，通常意味着一次加上一个片段，而每多一步都要花费时间和金钱。欧洲的化学家如今报告了一条短得多的路线，可以合成螺环化合物——在这类环状分子中，两个环共用一个原子。\n\n在这样的分子中，两个环在同一个共享的碳原子上相接。这种形状刚硬，而且具有很强的三维性，这正是药物设计者想要的：一个坚硬的骨架，能把化学基团固定在精确的位置上。而在此之前，它们通常要通过八步甚至更长的步骤序列才能组装出来。\n\n研究团队取一个已经含有一个氧原子的环，往里面插入一个碳原子。这一次插入使一个六元环变大，并释放出张力，也就是弯曲的环里积聚的紧张能量。释放出的能量随后驱动这个环折叠，形成螺环形状。“我们不去构建第二个环，”一位作者说，“我们让分子自己去构建它。”\n\n这个反应在室温下进行，使用廉价的试剂（引发反应的化学品），并且能耐受许多常见的化学基团，因此可以用在合成的后期，也就是分子已经很有价值的时候。该团队已经合成了四十多种螺环产物，其中包括一些已知候选药物的片段。工业界的化学家称这项工作是一份实用的礼物：更短的路线意味着更少的纯化步骤和更少的废物。",
+      "questions": [
+        {
+          "q": "What is the key step of the new method?",
+          "options": [
+            "Joining two finished rings with a metal catalyst.",
+            "Inserting a single carbon atom into a ring that already contains oxygen.",
+            "Removing an oxygen atom from a six-membered ring.",
+            "Building the second ring directly from small fragments."
+          ],
+          "answer": 1,
+          "explain": "【细节理解】第三段明确说团队“取一个已含氧原子的环，往里面插入一个碳原子”，B 为原文同义改写；D 与“我们不去构建第二个环”相反，A 文中无此步骤，C 把“插入碳”偷换成“去掉氧”。"
+        },
+        {
+          "q": "Why are spirocyclic shapes attractive to drug designers?",
+          "options": [
+            "They dissolve in water more easily than flat molecules.",
+            "They can be made without any chemical reagents.",
+            "They are always cheaper than chain-like molecules.",
+            "Their rigid, three-dimensional frame fixes chemical groups in place."
+          ],
+          "answer": 3,
+          "explain": "【推理判断】第二段说这种形状“刚硬、三维”，正是设计者想要的那种“能把化学基团固定在精确位置的骨架”，D 是同义推导；A、C 文中无据，B 与第四段“使用廉价试剂”矛盾。"
+        },
+        {
+          "q": "What does 'tolerates' in paragraph 4 most probably mean?",
+          "options": [
+            "Is not disturbed by.",
+            "Destroys completely.",
+            "Reacts violently with.",
+            "Has to be protected from."
+          ],
+          "answer": 0,
+          "explain": "【词义猜测】该词与“室温、廉价试剂”并列，说明反应适用面广，故 tolerates 表示“能耐受、不受其干扰”，选 A；B、C 意思相反，D 把“耐受”误解为“需要被保护”。"
+        },
+        {
+          "q": "What is the passage mainly about?",
+          "options": [
+            "The history of ring-shaped compounds in medicine.",
+            "Why industrial chemists avoid long synthesis routes.",
+            "A one-atom insertion method that shortens the making of spirocyclic molecules.",
+            "The difficulty of purifying spirocyclic drug candidates."
+          ],
+          "answer": 2,
+          "explain": "【主旨大意】全文围绕“插入一个碳原子就能得到螺环分子”这一新方法，并补充其原理与优势，C 概括最全；A、D 只涉细节或背景，B 是结果而非中心。"
+        }
+      ]
+    },
+    {
+      "id": "r18",
+      "date": "2026-11",
+      "source": "Nature",
+      "site": "Nature 659, 8139",
+      "url": "https://www.nature.com/nature/volumes/659/issues/8139",
+      "tag": "干细胞",
+      "image": "https://raw.githubusercontent.com/FishDoge9/dfy-reading/main/dfy_r_lung.png",
+      "title": "Lung repair goes further than textbooks promised",
+      "titleCn": "肺的修复能力比教科书说的更强",
+      "passage": "The lungs are often described as simple balloons, but the tissue that lines them is far more organized. The deepest part of the lung, the alveoli, are tiny air sacs where oxygen enters the blood. They connect to the bronchioles, narrow tubes that carry air in and out. For decades, textbooks taught that each part keeps to its own job once the lung is fully formed.\n\nA study published in Nature challenges that picture. Working with mouse tissue and human lung organoids (small lab-grown copies of lung tissue), researchers followed what happened after part of the lung was damaged. Alveolar cells did not simply repair themselves. Some of them changed identity, moved into the airways and became working bronchiole cells, complete with the tiny hair-like structures that sweep out dust.\n\nThe change was not random. It happened mainly where the two tissues meet, and it required a signal that injured cells release when oxygen levels fall. When the team blocked that signal, the repair stalled.\n\nThe finding matters for medicine. Many lung diseases destroy the small airways first, and there is no way to rebuild them today. If human alveoli can be guided to supply new bronchiole cells, doctors may one day help the lung repair itself instead of only treating the symptoms.",
+      "passageCn": "肺常被形容成简单的气球，但衬在里面的组织要复杂得多。肺最深处的肺泡是微小的气囊，氧气在那里进入血液。它们与细支气管相连，后者是把空气送入和送出的细窄管道。几十年来，教科书一直教导说，肺完全成形之后，每个部分都只做自己的工作。\n\n发表在《自然》上的一项研究挑战了这幅图景。研究者利用小鼠组织和人类肺类器官（在实验室里培育出的肺组织微小副本），追踪了肺部一部分受损之后发生了什么。肺泡细胞并没有简单地自我修复。其中一些细胞改变了身份，迁移进气道，变成了能工作的细支气管细胞，还长出了那些把灰尘扫出去的小小的毛发状结构。\n\n这种改变并不是随机的。它主要发生在两种组织交界的地方，并且需要一种信号——受伤的细胞在氧气水平下降时会释放这种信号。当研究团队阻断这一信号时，修复就停滞了。\n\n这一发现对医学很重要。许多肺病最先破坏的是小气道，而目前没有办法把它们重建起来。如果人类的肺泡能够被引导着提供新的细支气管细胞，医生也许有一天能帮助肺自我修复，而不只是治疗症状。",
+      "questions": [
+        {
+          "q": "What did the researchers observe after part of the lung was damaged?",
+          "options": [
+            "Alveolar cells stopped dividing and soon died.",
+            "Bronchiole cells turned back into alveolar cells.",
+            "Some alveolar cells changed into working bronchiole cells.",
+            "New alveoli grew out of the bronchiole tubes."
+          ],
+          "answer": 2,
+          "explain": "【细节理解】第二段直接说明“一些肺泡细胞改变身份、迁移进气道、变成能工作的细支气管细胞”，C 与之完全一致；B 方向颠倒，A、D 原文均未提及。"
+        },
+        {
+          "q": "What does 'stalled' in paragraph 3 mean?",
+          "options": [
+            "Stopped making progress.",
+            "Became much faster.",
+            "Spread to other organs.",
+            "Caused serious bleeding."
+          ],
+          "answer": 0,
+          "explain": "【词义猜测】前一句说修复依赖该信号，“当团队阻断信号时，修复就 stalled”，可见指修复“停滞、推进不下去”，选 A；B 方向相反，C、D 与该语境无关。"
+        },
+        {
+          "q": "What is the main idea of the passage?",
+          "options": [
+            "Lungs are far simpler organs than textbooks suggest.",
+            "The lung can turn alveolar cells into airway cells, which may help future repair treatments.",
+            "Organoids are the only reliable way to study human lung disease.",
+            "Oxygen levels decide whether lung cells live or die."
+          ],
+          "answer": 1,
+          "explain": "【主旨大意】文章先摆旧观点，再报告“肺泡细胞可转变为细支气管细胞”的新发现及其医学意义，B 覆盖这两层；A 与文意相反，C、D 只是局部信息。"
+        },
+        {
+          "q": "What is the author's attitude towards the finding?",
+          "options": [
+            "Doubtful, because the evidence comes only from mice.",
+            "Indifferent, since lung disease is already well treated.",
+            "Critical, because the mechanism is still unknown.",
+            "Hopeful about its medical value, though real treatments are still ahead."
+          ],
+          "answer": 3,
+          "explain": "【作者态度】末段用“matters for medicine”“may one day help the lung repair itself”表达积极期待，同时用 may one day 留有余地，D 最准确；A、C 的否定语气与原文不符，B 属无中生有。"
+        }
+      ]
+    },
+    {
+      "id": "r19",
+      "date": "2026-11",
+      "source": "Nature",
+      "site": "Nature（DOI: 10.1038/s41586-026-11285-x）",
+      "url": "https://www.nature.com/articles/s41586-026-11285-x",
+      "tag": "环境科学",
+      "image": "https://raw.githubusercontent.com/FishDoge9/dfy-reading/main/dfy_r_plastic.png",
+      "title": "Wildlife plastic burden follows the human footprint",
+      "titleCn": "野生动物体内的塑料负担与人类活动足迹同步",
+      "passage": "Microplastics, plastic pieces under five millimetres, have been found on mountain tops, in Arctic ice and in human blood. What has been missing is a clear link between these particles and how people use the land.\n\nA study in Nature now supplies one. Researchers collected tissue samples from more than 1,200 wild animals, from fish to seabirds, at 68 sites across four continents. Each site was scored for human pressure: the density of roads, buildings, farming and industry nearby. The animals were then examined for plastic particles in their bodies.\n\nThe pattern was strong. At the most heavily used sites, animals carried on average six times more plastic than at the most remote ones. The particles were mostly fibres from clothing and fragments of packaging, and they turned up in the liver, the gut and even the brain. 'We expected a signal,' the lead author said, 'but not one this clean.'\n\nThe team is careful about cause and effect. The data show where plastic accumulates, not how much harm it does, and laboratory studies suggest that effects depend on the type and size of the particle. Still, the results give regulators something they lacked: a map showing which populations are most exposed, and a reason to test wildlife, not just water, when they measure plastic pollution.",
+      "passageCn": "微塑料，即小于五毫米的塑料碎片，已经在山顶、北极冰层和人类血液中被发现。此前一直缺失的，是这些颗粒与人们利用土地的方式之间的明确联系。\n\n《自然》上的一项研究如今提供了这样一条联系。研究者在四大洲的 68 个地点，从鱼到海鸟，采集了 1200 多只野生动物的组织样本。每个地点都按人类压力打分：附近道路、建筑、农业和工业的密度。随后，研究者检查了这些动物体内的塑料颗粒。\n\n规律非常明显。在人类活动最密集的地点，动物体内的塑料平均比最偏远的地点高六倍。这些颗粒大多是来自衣物的纤维和包装的碎片，它们在肝脏、肠道甚至大脑中被发现。“我们预期会看到一个信号，”第一作者说，“但没想到会这么干净利落。”\n\n研究团队对因果关系保持谨慎。数据说明的是塑料在哪里积累，而不是它造成多大伤害；实验室研究表明，影响取决于颗粒的类型和大小。尽管如此，这些结果给了监管者他们此前缺少的东西：一张显示哪些种群暴露最多的地图，以及在他们测量塑料污染时除水之外还要检测野生动物的理由。",
+      "questions": [
+        {
+          "q": "How did the researchers test the link between human activity and plastic burden?",
+          "options": [
+            "They fed wild animals with plastic particles in the laboratory.",
+            "They measured plastic in rivers and compared it with rainfall.",
+            "They asked local people how much plastic they used each week.",
+            "They scored human pressure at 68 sites and measured plastic in animals from those sites."
+          ],
+          "answer": 3,
+          "explain": "【细节理解】第二段写明：在四大洲 68 个地点采样，为每个地点的人类压力打分，再检测动物体内塑料，D 完整复现了这一设计；A、B、C 都不是该研究的做法。"
+        },
+        {
+          "q": "What can be inferred from the third paragraph?",
+          "options": [
+            "Plastic particles are found only in the digestive system.",
+            "Animals living far from human activity carry less plastic.",
+            "Fibres from clothing do no harm to wildlife.",
+            "The most heavily used sites had about the same level as remote ones."
+          ],
+          "answer": 1,
+          "explain": "【推理判断】“最密集地点比最偏远地点多六倍”可反推出偏远地区动物体内塑料更少，B 正确；A 被“甚至大脑”否定，D 与六倍差距矛盾，C 文中未作判断。"
+        },
+        {
+          "q": "What does the lead author mean by 'not one this clean'?",
+          "options": [
+            "The samples were not washed properly before testing.",
+            "The result was too small to be useful.",
+            "The pattern was clearer and more consistent than expected.",
+            "The animals were healthier than the team had expected."
+          ],
+          "answer": 2,
+          "explain": "【词义猜测】clean 在此形容数据“干净、利落”，即相关趋势异常清晰一致，与上句“规律非常明显”呼应，选 C；A 把 clean 误解为“洗干净”，B、D 与语境无关。"
+        },
+        {
+          "q": "What is the author's attitude towards the study?",
+          "options": [
+            "Objective, presenting both its strong evidence and its limits.",
+            "Disappointed that no harm to wildlife was proved.",
+            "Angry about the way regulators have behaved.",
+            "Certain that plastic is the main cause of wildlife disease."
+          ],
+          "answer": 0,
+          "explain": "【作者态度】末段既肯定结果的价值（给监管者一张暴露地图），又指出它只显示积累、不显示危害，语气客观平衡，A 正确；B、C 带有文中没有的情绪，D 过度断言。"
+        }
+      ]
+    },
+    {
+      "id": "r20",
+      "date": "2026-11",
+      "source": "Nature",
+      "site": "Nature（2026 年度论文）",
+      "url": "https://www.nature.com/nature/articles?searchType=journalSearch&sort=PubDate&year=2026",
+      "tag": "细胞生物学",
+      "image": "https://raw.githubusercontent.com/FishDoge9/dfy-reading/main/dfy_r_pore.png",
+      "title": "The nuclear pore barrier flows like a liquid",
+      "titleCn": "核孔屏障像液体一样流动",
+      "passage": "Every cell keeps its DNA inside a nucleus wrapped in a double membrane pierced by thousands of pores. Each pore is a channel, and inside it sits a barrier made of proteins. Small molecules slip through; large ones must be carried, and only the right ones are let in.\n\nThat barrier has always been drawn as a fixed structure, like a woven basket. A 2026 study in Nature suggests otherwise. Using fast imaging, researchers watched the barrier proteins in living cells and found that they move constantly, flowing like a drop of liquid rather than holding a rigid shape. The barrier is dense enough to block unwanted cargo, yet fluid enough to let authorised molecules pass quickly.\n\nComputer simulations explained how this is possible. A sugar modification on the barrier proteins weakens the attractions between them and keeps the material soft, while the carrier protein importin-beta acts as a temporary key: when it binds, local order changes and the barrier opens just long enough for cargo to slip through.\n\nThe work may change how scientists think about other protective layers in the cell, many built from proteins that look disordered. It also offers a target for drugs that must enter the nucleus: anything that hardens the barrier would slow delivery, and anything that softens it might let treatments in.",
+      "passageCn": "每个细胞都把 DNA 保存在细胞核里，而细胞核被一层双层膜包裹，膜上被打穿了成千上万个孔。每个孔都是一条通道，通道里坐着一道由蛋白质构成的屏障。小分子可以溜过去；大分子必须被运送，而且只有正确的分子才被放行。\n\n这道屏障一直都被画成一种固定的结构，像一只编织的篮子。2026 年发表在《自然》上的一项研究给出了不同的答案。研究者用高速成像观察活细胞中的屏障蛋白，发现它们不停地运动，像一滴液体那样流动，而不是保持一个刚硬的形状。屏障足够致密，可以挡住不想要的货物，却又足够流动，让获得许可的分子迅速通过。\n\n计算机模拟解释了这如何成为可能。屏障蛋白上的一种糖修饰削弱了它们之间的吸引力，使材料保持柔软；而载体蛋白 importin-β 则充当一把临时的钥匙：当它结合时，局部的秩序发生改变，屏障打开刚好足够长的时间，让货物溜进去。\n\n这项工作可能改变科学家对细胞中其他保护层的看法，其中许多保护层也是由看起来无序的蛋白质构成的。它还为必须进入细胞核的药物提供了一个靶点：任何使屏障变硬的东西都会减慢递送，而任何使它变软的东西也许能让治疗手段进去。",
+      "questions": [
+        {
+          "q": "What did the fast imaging of living cells reveal?",
+          "options": [
+            "The barrier proteins keep moving and reshaping like a liquid.",
+            "The pores close completely whenever cargo arrives.",
+            "The barrier is a fixed basket woven from proteins.",
+            "Small molecules cannot pass through the pores at all."
+          ],
+          "answer": 0,
+          "explain": "【细节理解】第二段说成像显示屏障蛋白“不停运动、像液体一样流动，而不是保持刚硬形状”，A 为原文同义转述；C 恰是被推翻的旧观点，B、D 与第一段“小分子可溜过”矛盾。"
+        },
+        {
+          "q": "Why is the fluid nature of the barrier useful to a cell?",
+          "options": [
+            "It allows DNA to leave the nucleus freely.",
+            "It stops every large molecule from entering the nucleus.",
+            "It blocks unwanted cargo while letting authorised molecules through quickly.",
+            "It makes the nuclear membrane thicker and stronger."
+          ],
+          "answer": 2,
+          "explain": "【推理判断】第二段末句指出屏障“致密到能挡住不想要的货物，又流动到能让获准的分子迅速通过”，C 正是这一双重作用的概括；A 与“DNA 留在核内”相反，B 过于绝对，D 文中无据。"
+        },
+        {
+          "q": "What does 'hardens' in the last paragraph mean?",
+          "options": [
+            "Becomes more colourful.",
+            "Becomes more watery.",
+            "Becomes more expensive.",
+            "Becomes more rigid."
+          ],
+          "answer": 3,
+          "explain": "【词义猜测】hardens 与后半句 softens 构成对比，指屏障变硬、不易流动，即 becomes more rigid，选 D；B 恰好相反，A、C 与该语境无关。"
+        },
+        {
+          "q": "Which statement best summarises the passage?",
+          "options": [
+            "Nuclear pores are simple channels that never change shape.",
+            "The nuclear pore barrier behaves like a liquid, and specific molecules keep it that way.",
+            "Importin-beta is the only protein found in the nuclear pore.",
+            "Computer simulations have replaced experiments in cell biology."
+          ],
+          "answer": 1,
+          "explain": "【主旨大意】文章核心是“屏障呈流动的液体状”，并解释糖修饰与 importin-β 如何维持这种状态，B 兼顾两方面；A 是旧观点，C 绝对化，D 夸大了模拟的作用。"
+        }
+      ]
+    },
+    {
+      "id": "r21",
+      "date": "2026-11",
+      "source": "Nature",
+      "site": "Nature（2026 年度论文）",
+      "url": "https://www.nature.com/nature/articles?searchType=journalSearch&sort=PubDate&year=2026",
+      "tag": "材料科学",
+      "image": "https://raw.githubusercontent.com/FishDoge9/dfy-reading/main/dfy_r_network.png",
+      "title": "Materials designed with the language of networks",
+      "titleCn": "用网络的语言设计材料",
+      "passage": "Engineers who design new materials usually start with a block and ask how it will bend. A growing group of researchers starts elsewhere: with a network.\n\nThe idea comes from complex network science, which studies how power grids and brain cells are connected. Such networks have unusual properties. A small change in one link can spread in unexpected ways, and the same connections can behave very differently depending on how their parts are arranged.\n\nA US team used these rules to build materials from thousands of identical struts (thin support bars), joined in patterns borrowed from network theory. When one part is pressed, the force is not concentrated in one spot but shared across many paths, so the material resists damage. Its stiffness can be tuned by changing which links are present, without changing what it is made of. And because vibrations travel along the network instead of crossing it evenly, it can carry a wave in one direction and block it in another.\n\nPossible uses range from helmets that spread the impact of a fall to robot joints that must be stiff one moment and soft the next. They are still hard to make at scale, but the approach shows something broader: an engineering problem can sometimes be solved by borrowing a language developed for something else entirely.",
+      "passageCn": "设计新材料的工程师通常从一块东西开始，问它会怎样弯曲。而越来越多研究者从别的地方开始：从一个网络开始。\n\n这个想法来自复杂网络科学，这门学科研究电网和脑细胞是如何连接的。这样的网络有一些不寻常的性质。一个连接上的小改变会以意想不到的方式扩散；而同一组连接，根据其各部分排列方式的不同，行为可能非常不一样。\n\n美国的一个团队利用这些规律，用成千上万根相同的细小支杆（细支撑条）搭建材料，并按从网络理论借来的图案连接起来。当一部分被压时，力不会集中在一个点上，而是分散到许多条路径上，因此材料能抵抗损伤。它的刚度只需改变存在哪些连接就能调节，而不必改变制造它的材料。而且由于振动是沿着网络传播、而不是均匀地穿过它，同一块材料可以让波朝一个方向传播，而在另一个方向把它挡住。\n\n可能的用途从分散跌倒冲击力的头盔，到必须在某个时刻刚硬、在下一刻柔软的机器人关节。这些材料在大规模制造上仍然困难，但这种方法展示了更广泛的一点：工程中的一个问题，有时可以借用为完全另一件事发展出来的语言来解决。",
+      "questions": [
+        {
+          "q": "What happens when one part of the network material is pressed?",
+          "options": [
+            "The whole block melts at that point.",
+            "The force is stored in a single strut.",
+            "The force is shared across many paths.",
+            "The material turns completely soft."
+          ],
+          "answer": 2,
+          "explain": "【细节理解】第三段说受力时“力不集中在一个点，而是分散到许多路径上”，C 与之直接对应；B 恰与原文相反，A、D 文中都没有出现。"
+        },
+        {
+          "q": "What can be inferred about the stiffness of the material?",
+          "options": [
+            "It can be changed by altering the connections rather than the base material.",
+            "It is fixed once the struts have been made.",
+            "It depends only on the temperature of the room.",
+            "It is lower than that of any ordinary solid."
+          ],
+          "answer": 0,
+          "explain": "【推理判断】原文说“只要改变存在哪些连接就能调节刚度，而不用改变材料本身”，可推知 A；B 与之矛盾，C、D 在文中没有任何依据。"
+        },
+        {
+          "q": "Which is the best title for the passage?",
+          "options": [
+            "How Power Grids Fail in Winter",
+            "The End of Traditional Engineering",
+            "Robots That Learn to Walk",
+            "Building Materials from Network Science"
+          ],
+          "answer": 3,
+          "explain": "【主旨大意】全文讲“借用复杂网络理论设计新型材料”，D 既点明对象又点明方法；A 只是文中顺手提到的例子，B 过于夸张，C 仅是用途之一。"
+        },
+        {
+          "q": "What is the author's attitude towards the network approach?",
+          "options": [
+            "Doubtful, because it has no possible uses.",
+            "Positive, while noting that large-scale production is still hard.",
+            "Uninterested, because the materials exist only on paper.",
+            "Critical, because it borrows ideas from other fields."
+          ],
+          "answer": 1,
+          "explain": "【作者态度】末段先列用途，再用“still hard to make at scale”点出局限，整体是肯定并带保留，B 最贴合；A、C、D 的语气与原文不符。"
         }
       ]
     }
