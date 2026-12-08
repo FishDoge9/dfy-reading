@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "updated": "2026-12",
   "reading": [
     {
@@ -1238,6 +1238,65 @@
           ],
           "answer": 1,
           "explain": "【作者态度】末段先列用途，再用“still hard to make at scale”点出局限，整体是肯定并带保留，B 最贴合；A、C、D 的语气与原文不符。"
+        }
+      ]
+    },
+    {
+      "id": "r22",
+      "date": "2026-11",
+      "source": "Advanced Materials",
+      "site": "Advanced Materials（2026）",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75557",
+      "tag": "人工智能",
+      "image": "https://raw.githubusercontent.com/FishDoge9/dfy-reading/main/dfy_r_airobot.png",
+      "title": "An AI robot scientist speeds up battery research",
+      "titleCn": "AI 机器人科学家加速电池材料研究",
+      "passage": "Finding a good material for the next generation of batteries is slow work. A solid electrolyte, the part that lets charged particles move inside a battery without any liquid, has to be hard enough to stop short circuits, soft enough to keep good contact with the electrodes, and stable over thousands of charging cycles. There are thousands of possible chemical combinations, and testing each one in the laboratory can take days.\n\nA new study published in Advanced Materials shows a faster way. The team built what they call a robotic scientist: a system in which artificial intelligence plans which materials to try, software simulates them long before any powder is made, and a robot arm actually mixes and tests the best candidates. The results of every test go straight back into the AI, which then decides what to try next.\n\nUsing this loop, the researchers explored solid electrolytes far more quickly than a human team could have done by hand. The system also kept a record of every step, so other laboratories can repeat the work.\n\nThe authors are careful about their claims. A robotic system does not yet replace a chemist's judgement, and scaling a promising material up to a real battery is still the hard part. But the pattern - AI choosing, simulation checking, robots testing - is now being tried across many fields.",
+      "passageCn": "为下一代电池寻找合适的材料是一件很慢的活。固态电解质——也就是让带电粒子在电池内部移动、而不需要任何液体的那部分——必须足够硬以阻止短路，足够软以与电极保持良好接触，并且能在数千次充放电循环中保持稳定。可能的化学组合有成千上万种，而在实验室里测试每一种可能要花好几天。\n\n发表在《先进材料》上的一项新研究给出了一条更快的路。这个团队造出了他们所称的“机器人科学家”：在这个系统里，人工智能负责规划该试哪些材料，软件在任何粉末被制作出来之前就对它们进行模拟，而机械臂则真正去混合并测试最有希望的候选者。每一次测试的结果都会直接回传给 AI，由它再决定下一步试什么。\n\n借助这样一个循环，研究人员探索固态电解质的速度远快于一个人类团队手工去做。该系统还记录了每一个步骤，因此其它实验室可以重复这项工作。\n\n作者对自己的结论很谨慎。机器人系统目前还不能取代化学家的判断，而把一种有前景的材料放大到真正的电池上仍然是难的那一步。但这一模式——AI 挑选、模拟核对、机器人测试——如今正在许多领域被尝试。",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what is one requirement for a solid electrolyte?",
+          "options": [
+            "It must make the battery much lighter.",
+            "It must let charged particles move without liquid.",
+            "It must store more heat than liquid ones.",
+            "It must replace the electrodes completely."
+          ],
+          "answer": 1,
+          "explain": "【细节理解】第一段明确说固态电解质是\"让带电粒子在电池内部移动、而不需要任何液体的那部分\"，故选 B。A 减轻重量、C 储存更多热量、D 取代电极 文中都没有提到。"
+        },
+        {
+          "q": "How does the robotic system decide what to test next?",
+          "options": [
+            "By asking a chemist after every experiment.",
+            "By following a long fixed list prepared in advance.",
+            "By sending each test result back to the AI.",
+            "By testing every possible chemical combination."
+          ],
+          "answer": 2,
+          "explain": "【细节理解】第二段最后一句说每次测试的结果都会直接回传给 AI，由它决定下一步试什么，故选 C。A 与\"机器人科学家\"的自动化相反，B 固定清单无法根据结果调整，D 原文说组合有成千上万种、不可能全测。"
+        },
+        {
+          "q": "The word \"loop\" in paragraph 3 refers to ______.",
+          "options": [
+            "a circle drawn on a computer screen",
+            "a piece of wire inside a battery",
+            "a special kind of solid electrolyte",
+            "a repeated cycle of connected steps"
+          ],
+          "answer": 3,
+          "explain": "【词义猜测】上文描述了\"AI 规划 → 软件模拟 → 机器人测试 → 结果回到 AI\"这样一轮流程，loop 指的就是这个反复进行的循环，故选 D。A、B 是字面误解，C 把 loop 当成材料名称。"
+        },
+        {
+          "q": "What is the authors' attitude towards the new system?",
+          "options": [
+            "Careful but positive.",
+            "Completely negative.",
+            "Totally uninterested.",
+            "Overconfident about replacing chemists."
+          ],
+          "answer": 0,
+          "explain": "【作者态度】最后一段说作者\"对自己的结论很谨慎\"，承认还不能取代化学家的判断、放大到真实电池仍是难点，但同时也肯定了这种模式正在许多领域被尝试，属于\"谨慎而积极\"，故选 A。B、C 与原文相反，D 与作者明确保留的态度相反。"
         }
       ]
     }
