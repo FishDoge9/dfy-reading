@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "updated": "2026-12",
   "reading": [
     {
@@ -1297,6 +1297,183 @@
           ],
           "answer": 0,
           "explain": "【作者态度】最后一段说作者\"对自己的结论很谨慎\"，承认还不能取代化学家的判断、放大到真实电池仍是难点，但同时也肯定了这种模式正在许多领域被尝试，属于\"谨慎而积极\"，故选 A。B、C 与原文相反，D 与作者明确保留的态度相反。"
+        }
+      ]
+    },
+    {
+      "id": "r23",
+      "date": "2026-12",
+      "source": "主题综述",
+      "site": "Nature：机器学习专题",
+      "url": "https://www.nature.com/subjects/machine-learning",
+      "tag": "AI 医疗",
+      "image": "https://raw.githubusercontent.com/FishDoge9/dfy-reading/main/dfy_r_aimed.png",
+      "title": "Reading Scans with a Machine's Eye",
+      "titleCn": "用机器的眼睛读片",
+      "passage": "Medical imaging is one of the clearest places where artificial intelligence, or AI, has entered the hospital. Trained on hundreds of thousands of labelled scans, a computer model can learn to spot a small tumour (an abnormal growth), a crack in a bone or a tiny bleed in the brain. On some narrow tasks, studies suggest, such a model agrees with experienced radiologists more than nine times out of ten.\n\nThe everyday value is easy to see. Radiology departments are often short of staff, and a doctor who has read two hundred images in one day can grow tired and miss a quiet sign. A machine never gets bored, and it can sort a day's images so that the urgent cases are seen first. In small country hospitals where no specialist works, the same software may offer a first opinion that patients never had before.\n\nYet the software can also fail quietly. A model trained on images from one region may work poorly on patients from another, because bodies, machines and hospital habits all differ. It is also hard for a doctor to ask why the program marked a shadow: a deep learning model gives an answer but rarely a reason. And the signature at the bottom of the report still belongs to the doctor, not to the machine.",
+      "passageCn": "医学影像学是人工智能（AI）走进医院最明显的领域之一。在数十万张标注过的扫描图像的训练下，一个计算机模型可以学会发现一个小肿瘤（异常的增生）、骨头上的裂缝，或大脑中微小的出血点。研究表明，在某些特定任务上，这样的模型与经验丰富的放射科医生的判断一致率超过十分之九。\n\n它的日常价值很容易看出来。放射科往往人手不足，而一位医生一天里已经看过两百张片子之后，很容易疲倦，从而漏掉一个不明显的征象。机器从不厌倦，而且它能把一天的影像排序，让紧急病例先被看到。在没有专家坐诊的乡村小医院里，同样的软件也许能提供病人以前从未得到过的初步意见。\n\n然而，这类软件也可能悄悄地出错。在一个地区的影像上训练出来的模型，用到另一地区的病人身上时可能表现很差，因为病人的身体、设备和医院的习惯各不相同。医生也很难追问程序为什么标出了某处阴影：深度学习模型给出答案，却很少给出理由。而报告最下方的签名，仍然属于医生，而不属于机器。",
+      "questions": [
+        {
+          "q": "What advantage of AI in radiology is mentioned in paragraph 2?",
+          "options": [
+            "It keeps working without getting tired and can put urgent cases first.",
+            "It can replace every radiologist in a large hospital.",
+            "It explains each of its decisions to the doctor in detail.",
+            "It can be trained without any labelled images."
+          ],
+          "answer": 0,
+          "explain": "【细节理解】第二段明确说机器“从不厌倦”，并且能把一天的影像排序、让紧急病例先被看到，A 是原文同义改写；B 与末段“签名仍属于医生”矛盾，C 与第三段“很少给出理由”相反，D 与第一段“数十万张标注图像”相反。"
+        },
+        {
+          "q": "Why may a model trained in one region perform poorly in another?",
+          "options": [
+            "Because doctors there refuse to use the software.",
+            "Because the model is too slow to read images in busy hours.",
+            "Because patients, equipment and local practice there are different.",
+            "Because the model has never been given any human answers."
+          ],
+          "answer": 2,
+          "explain": "【推理判断】第三段给出原因：不同地区的病人身体、机器设备和医院习惯都不一样，数据差异会让模型失效，C 与之同义；A、B 文中无据，D 与“用标注数据训练”的事实冲突。"
+        },
+        {
+          "q": "The phrase \"fail quietly\" in paragraph 3 most probably means that the software ______.",
+          "options": [
+            "stops working and shows a clear warning",
+            "makes mistakes that people may not notice",
+            "becomes slower when the images pile up",
+            "refuses to give any answer at all"
+          ],
+          "answer": 1,
+          "explain": "【词义猜测】下文紧接着讲模型换到别处会“表现很差”、医生又难以追问理由，说明错误是无声发生的，B 最贴合；A 是“明显报警”，与 quietly 相反；C 谈速度、D 谈拒答，均非本段所指。"
+        },
+        {
+          "q": "What is the passage mainly about?",
+          "options": [
+            "Why AI will soon take the place of radiologists.",
+            "How hospitals collect enough training images.",
+            "The legal rules that control AI in hospitals.",
+            "The promise of AI in medical imaging and the limits it still has."
+          ],
+          "answer": 3,
+          "explain": "【主旨大意】全文两段讲价值（准确率、减负、缺医地区），一段讲风险（数据差异、难解释、责任在医生），D 同时覆盖两面；A、B、C 或过度推断，或只是文中一笔带过的背景。"
+        }
+      ]
+    },
+    {
+      "id": "r24",
+      "date": "2026-12",
+      "source": "主题综述",
+      "site": "Nature：人工智能专题",
+      "url": "https://www.nature.com/subjects/artificial-intelligence",
+      "tag": "AI 教育",
+      "image": "https://raw.githubusercontent.com/FishDoge9/dfy-reading/main/dfy_r_aiedu.png",
+      "title": "A Tutor That Never Sleeps",
+      "titleCn": "一个从不睡觉的家教",
+      "passage": "For years, teachers have been promised that computers would make learning personal. The promise is finally getting closer. Software built on large language models can read a student's answer, work out where the misunderstanding lies and produce the next exercise at the right level. It can do so at three in the morning, as often as the student asks.\n\nThe relief for teachers is real. Marking forty essays on the same topic is not the best use of a teacher's evening, and a machine can give quick, though imperfect, feedback on grammar and structure while the teacher spends time on ideas. In crowded classrooms, AI can also offer extra practice to the fastest and the slowest students at once.\n\nThe trouble is that a helpful answer can end the thinking. If a student copies a paragraph from a chatbot and hands it in, nothing has been learned except that copying works. Worse, AI explanations are sometimes simply wrong, and a confident tone can make a wrong explanation sound right. Teachers also report that students who lean on the tool every evening lose the habit of sitting with a difficult text for ten minutes. So the classroom has to change: the aim is no longer to obtain an answer but to ask questions the machine cannot finish on its own.",
+      "passageCn": "多年来，人们一直向教师承诺：计算机会让学习变得个性化。这个承诺终于越来越近了。建立在大型语言模型之上的软件可以读懂学生的回答，判断出理解偏差在哪里，并给出难度合适的下一道练习。它可以在凌晨三点这样做，学生问多少次都行。\n\n教师的轻松是实实在在的。批改四十篇同题作文并不是教师夜晚最好的用法，而机器可以就语法和结构给出迅速却不完美的反馈，让教师把时间花在思想内容上。在拥挤的课堂上，AI 还能同时给最快和最慢的学生额外的练习。\n\n麻烦在于，一个有用的答案可能终止思考。如果学生从聊天机器人那里抄一段话交上来，除了“抄袭有效”之外，什么也没有学到。更糟的是，AI 的解释有时根本就是错的，而自信的语气会让错误的解释听起来正确。教师们还反映，每晚都依赖这一工具的学生，会失去静下心来啃一篇难文章十分钟的习惯。因此课堂必须改变：目标不再是拿到一个答案，而是提出机器无法独自完成的问题。",
+      "questions": [
+        {
+          "q": "According to paragraph 2, what can AI do for teachers?",
+          "options": [
+            "It can decide which students should be moved to another class.",
+            "It can give quick feedback on grammar so teachers have time for ideas.",
+            "It can plan and teach a whole lesson without any help.",
+            "It can mark every essay with perfect accuracy."
+          ],
+          "answer": 1,
+          "explain": "【细节理解】第二段说机器能就“语法和结构”给出迅速但不完美的反馈，让教师把时间用在“思想内容”上，B 为原文改写；D 与“imperfect”矛盾，A、C 文中未提。"
+        },
+        {
+          "q": "What can be inferred about students who lean on the tool every evening?",
+          "options": [
+            "They usually get higher marks than their classmates.",
+            "They soon learn to check the machine's answers carefully.",
+            "They finish their homework much faster than others.",
+            "They may lose the patience to work through a hard text alone."
+          ],
+          "answer": 3,
+          "explain": "【推理判断】第四段说这类学生“失去静下心来啃难文章十分钟的习惯”，可推出其独立钻研的耐心在下降，D 为合理推论；A、B、C 文中均无依据，且 B 与“抄答案”的行为相反。"
+        },
+        {
+          "q": "What is the author's attitude towards AI tutors in the classroom?",
+          "options": [
+            "Supportive but cautious.",
+            "Completely doubtful.",
+            "Enthusiastic and uncritical.",
+            "Uninterested."
+          ],
+          "answer": 0,
+          "explain": "【作者态度】作者既肯定减负与个性化（第二段“relief is real”），又强调抄答案、错误解释与依赖的风险，并主张改变课堂，故为“支持但审慎”，A 正确；B、C 各偏一端，D 与全文的持续讨论不符。"
+        },
+        {
+          "q": "Which of the following would be the best title for the passage?",
+          "options": [
+            "How to Build a Better Chatbot",
+            "Why Teachers Fear New Technology",
+            "A Tireless Tutor: Its Promise and Its Problems",
+            "The End of the Traditional Classroom"
+          ],
+          "answer": 2,
+          "explain": "【最佳标题】文章先讲 AI 家教的优势，再讲抄答案、错误解释、削弱独立性等问题，C 同时点出“不疲倦”与“两面性”，概括最准；A 偏离教育主题，B、D 过于绝对。"
+        }
+      ]
+    },
+    {
+      "id": "r25",
+      "date": "2026-12",
+      "source": "主题综述",
+      "site": "Nature：人工智能伦理专题",
+      "url": "https://www.nature.com/subjects/machine-learning",
+      "tag": "AI 伦理",
+      "image": "https://raw.githubusercontent.com/FishDoge9/dfy-reading/main/dfy_r_aieth.png",
+      "title": "When Machines Learn from Human Work",
+      "titleCn": "当机器从人类作品中学习",
+      "passage": "Ask a generative AI to write a poem in the style of a dead novelist, and it will produce one in seconds. These systems learn by studying huge collections of text and images made by people. What comes out can be useful or beautiful, and it can also be false in a way that is hard to see.\n\nThe ethical arguments begin with that training data. Writers and artists ask whether their work was used without permission, and whether a machine that has read a million books may imitate them. Tech companies answer that all artists learn from existing work, and that the tools help creators who cannot afford a designer. Both claims contain something true, which is why courts in different countries have decided differently.\n\nA second argument is about trust. A deepfake (a video made to look real) can put words into a politician's mouth, and a faked photo spreads faster than the correction. Some governments now require labels or invisible watermarks on generated content. Critics reply that labels are easy to remove and honest users pay for dishonest ones.\n\nA third question is responsibility. When a chatbot gives dangerous medical advice, who should we blame: the company that built it, or the patient who believed it? There is no tidy answer. Rules and technology will have to move forward together, and neither will be enough alone.",
+      "passageCn": "让生成式 AI 模仿一位已故小说家的风格写一首诗，它几秒钟就能写出一首。这些系统是通过学习人们创作的大量文本和图像来学习的。产出的内容可能有用或优美，也可能以难以察觉的方式是虚假的。\n\n伦理争论从这些训练数据开始。作家和艺术家质问：他们的作品是否在未经许可的情况下被使用了？一个读过上百万本书的机器是否可以被允许模仿他们？科技公司回应说：从已有作品中学习正是所有艺术家学习的方式，而且这些工具能帮助那些请不起设计师的创作者。两种说法都含有真实的成分，这就是为什么不同国家的法院作出了不同的裁决。\n\n第二个争论关乎信任。深度伪造（一种被做得看起来很真实的视频）可以把话塞进政治人物嘴里，而一张伪造的照片会比更正传播得更快。一些政府现在要求对生成内容加标签或不可见的水印。批评者回应说，标签很容易被去掉，而诚实的用户要为不诚实的人付出代价。\n\n第三个问题是责任。当一个聊天机器人给出危险的医疗建议时，我们该责怪谁：是开发它的公司，还是相信了它的病人？并没有一个干净利落的答案。规则与技术必须一起前进，而任何一方单独都不够。",
+      "questions": [
+        {
+          "q": "What do critics say about labels and watermarks on generated content?",
+          "options": [
+            "They cost small companies far too much money.",
+            "They make the content impossible to share online.",
+            "They are easy to remove, so honest users suffer instead.",
+            "They are now required by every government in the world."
+          ],
+          "answer": 2,
+          "explain": "【细节理解】第三段末句说批评者认为“标签很容易被去掉，而诚实的用户要为不诚实的人付出代价”，C 为原文改写；D 与“一些政府（some governments）”矛盾，A、B 文中未提。"
+        },
+        {
+          "q": "Why does the author mention that courts in different countries have decided differently?",
+          "options": [
+            "To show that the law always favours tech companies.",
+            "To suggest that the question about training data is genuinely hard to settle.",
+            "To prove that writers and artists have already won their cases.",
+            "To warn readers that training AI is now against the law."
+          ],
+          "answer": 1,
+          "explain": "【推理判断】前一句说两种说法“都含有真实的成分”，紧接“所以各国法院裁决不同”，可推出作者意在说明该问题本身难以定论，B 正确；A、C、D 都与“各有道理、尚无定论”的语气不符，且文中未给出任何判决结果。"
+        },
+        {
+          "q": "The word \"tidy\" in the last paragraph is closest in meaning to ______.",
+          "options": [
+            "cheap and quick",
+            "carefully organized",
+            "completely fair",
+            "neat and satisfying"
+          ],
+          "answer": 3,
+          "explain": "【词义猜测】上文连抛“该怪公司还是病人”的追问，下文说规则与技术要一起前进，说明作者认为没有“干净利落、令人满意的答案”，D 最贴切；B 只取字面“整齐”，A、C 均为无关含义。"
+        },
+        {
+          "q": "What is the author's attitude towards the ethical questions raised by generative AI?",
+          "options": [
+            "The problems are real, and no single measure can settle them.",
+            "The problems are mostly exaggerated by writers and artists.",
+            "Technology alone will solve them as it improves.",
+            "Only governments can deal with them properly."
+          ],
+          "answer": 0,
+          "explain": "【作者态度】作者并列呈现三方争议，结尾说“规则与技术必须一起前进，任何一方单独都不够”，可见其认为问题真实且无单一解法，A 正确；B、C、D 都只取一面，与结尾的平衡立场相反。"
         }
       ]
     }
